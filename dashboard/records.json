@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-12T00:16:44.637256",
+  "fetched_at": "2026-12-12T22:57:58.480868",
   "source": "Harris County Clerk / HCAD",
   "date_range": {
     "from": "2026-12-05",
@@ -7,7 +7,7 @@
   },
   "total": 6771,
   "with_address": 1987,
-  "new_count": 462,
+  "new_count": 0,
   "records": [
     {
       "doc_num": "RP-2026-477150",
@@ -22,8 +22,8 @@
       "legal": "",
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVRa3/WehqSBAoq3o+QS5c+Cs0pqn+cg5OrGaUbmoibO41P3jVqIbT/3kbeITvWOVVhnKFVBqwAdLWdBel+a7kom3hSEeT2CHbIagrIzdeXz89y9+9/VmtYi8/mahvzf7Mg==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=BELLVIN+ANISHA+M%2C+BELLVIN+BENNIE+L+JR%2C+MACMORRAN+BLAINE",
-      "match_confidence": "MEDIUM",
-      "match_reason": "Name \u2192 single property (3w): BELLVIN ANISHA M",
+      "match_confidence": "LOW",
+      "match_reason": "Name \u2192 single property (2w): BELLVIN ANISHA",
       "prop_address": "204 E 34TH ST",
       "prop_city": "HOUSTON",
       "prop_state": "TX",
@@ -122,8 +122,8 @@
       "legal": "",
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVYQSkVgWmXK83piChc4m9Mdkgqm0orPGErgXR+uwY8ZYZEqhlQ+40XE6qUhFmbugLS14Kf4SwdYC+S0WYUXmjT/3f38aSfZ/hrGHvmY8Sj9CBqHvKyGb3JkNWsdI0wuTRQ==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=SAXXON+1+HOMES+LLC%2C+STONEKING+JENNIFER%2C+VALDEZ+FELIPE",
-      "match_confidence": "MEDIUM",
-      "match_reason": "Name \u2192 single property (3w): SAXXON 1 HOMES",
+      "match_confidence": "LOW",
+      "match_reason": "Name \u2192 single property (2w): SAXXON 1",
       "prop_address": "511 GRACELAND ST",
       "prop_city": "HOUSTON",
       "prop_state": "TX",
@@ -772,7 +772,7 @@
         "fips": "48201"
       },
       "dm_enriched_date": "2026-12-12",
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490427",
@@ -859,7 +859,7 @@
         "fips": "48201"
       },
       "dm_enriched_date": "2026-12-12",
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490414",
@@ -901,7 +901,7 @@
         "Named owner": 8
       },
       "score": 70,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489565",
@@ -943,7 +943,7 @@
         "Named owner": 8
       },
       "score": 70,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489140",
@@ -1371,7 +1371,7 @@
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVYaDul3xxaky+oIJfQsOgi0YmBF18fR9v/IX6z1duV2t7yLh30LSZpYbqnpA/2pcao5HnvlbAAErK8Iznt+MbZz3Qvzd711uhDttRbv+RyOpJD/L9XbcY4cFbe0E7BTlsg==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=NGUYEN+TUAN+D%2C+PAREDES+SERGIO+ALEXIS%2C+PHAN+NGUYET",
       "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): NGUYET PHAN",
+      "match_reason": "Name \u2192 single property (2w): NGUYET, PHAN",
       "prop_address": "10911 SAGELEAF LN",
       "prop_city": "HOUSTON",
       "prop_state": "TX",
@@ -2321,7 +2321,7 @@
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVcSNLUsVM95FaF68rf5uvYEHgTYWfGSRnj6sgAPp7K8gX8Xp92fkiAd4l534pintMXuzZ3LrsmiMFnJjKi6bG7INYVmsU8JOKmlqxa1CRPsOzQbCxheJC5Zp+D1ypIjFAA==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=FARB+JAMES+H%2C+SMITH+BERNADETTE",
       "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): BERNADETTE SMITH",
+      "match_reason": "Name \u2192 single property (2w): BERNADETTE, SMITH",
       "prop_address": "2047 WESTCREEK LN 708",
       "prop_city": "HOUSTON",
       "prop_state": "TX",
@@ -4576,8 +4576,8 @@
       "legal": "",
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVRyeNeCd3M1yVBxC/rE+pxeehqgpUBNGKD06iBRwrHnQDxgQB75xkO1iScnveqgp4EoRHUNc/KQ6Il3rKZWXl8YRy7HOMAHcEqvUbRSxLihZ3gYKuv6CxIvx+OgF1XzoQQ==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=DENK+SUSANNE+M%2C+KENT+JERI+RAE",
-      "match_confidence": "MEDIUM",
-      "match_reason": "Name \u2192 single property (3w): DENK SUSANNE M",
+      "match_confidence": "LOW",
+      "match_reason": "Name \u2192 single property (2w): DENK SUSANNE",
       "prop_address": "5331 CREEK SHADOWS DR",
       "prop_city": "HUMBLE",
       "prop_state": "TX",
@@ -4762,8 +4762,8 @@
       "legal": "",
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVQJHjshJG1289hmYDD/CgFEXkyPNZKShYUhAhCYh2q2+KckogOCoaE4BcWDc08ZdsBiM/+2bFbjGx1/9xGKU0WA4ONpSNYE59F4JetfAwDpSugC5JZ3YSB6ZAKkwqfNv+w==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=FRANK+BRIANNA+L%2C+FRANK+JACOB+C%2C+RAZA+HUSSAN+A",
-      "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): FRANK BRIANNA",
+      "match_confidence": "MEDIUM",
+      "match_reason": "Name \u2192 single property (3w): FRANK BRIANNA L",
       "prop_address": "22907 LABURNAME CT",
       "prop_city": "TOMBALL",
       "prop_state": "TX",
@@ -5791,8 +5791,8 @@
       "legal": "",
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVdLPqXfeEAPMd+MTmBLmjuiqmX5wMuEJ6bqGXOVk7pSZZKBKXIg91f1GP7FLatGdifVFljFrmx6hrxCofPRcKLK1mzDiWDuO39m4G9bQF/5Bl2hyJGRq44mx/VnjUNLVPQ==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=RANKIN+GREGORY+C%2C+RANKIN+SARAH+E%2C+REAGAN+JOSH%2C+REAGAN+KELSEA",
-      "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): RANKIN GREGORY",
+      "match_confidence": "MEDIUM",
+      "match_reason": "Name \u2192 single property (3w): RANKIN GREGORY C",
       "prop_address": "16802 VILLAGE CORNER CT",
       "prop_city": "HOUSTON",
       "prop_state": "TX",
@@ -6294,7 +6294,7 @@
         "Named owner": 8
       },
       "score": 66,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490045",
@@ -6336,7 +6336,7 @@
         "Named owner": 8
       },
       "score": 63,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-486834",
@@ -6702,8 +6702,8 @@
       "legal": "",
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVVBflJWa0ONLmbPbSbeHR/doCqsJKfC/2ZuVKQJATdC/WcKNzFxXqKdXCRlV909oQx6uXjuisf6MkdCRrGinlfGGDfIDzGEPpJLnBmb8AjTNIY3mzSES9KxpmkgRdpyAcw==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=GRECO+P+GATHIAN%2C+RIDLEY+KEITH",
-      "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): GRECO P",
+      "match_confidence": "MEDIUM",
+      "match_reason": "Name \u2192 single property (3w): GRECO P GATHIAN",
       "prop_address": "6511 WIMBLEDON TRAIL RD",
       "prop_city": "SPRING",
       "prop_state": "TX",
@@ -9396,8 +9396,8 @@
       "legal": "",
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVWB/T/hsHgJfU1U4Hhx0zEV93TyVrl+2gfvko8hCNGgpuxbHd2b/3edW/QJpJmKZTsjBhP4gep+2N1DS0nJCyCEI+IeD8aHnHgzo8+6+DxgpBg9iCrqm2PuwahzGL6C/7g==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=CHOPRA+%26+ASSOCIATES+LLC%2C+LAUDER+NICHOLAS+AUSTIN",
-      "match_confidence": "MEDIUM",
-      "match_reason": "Name \u2192 single property (3w): CHOPRA & ASSOCIATES",
+      "match_confidence": "LOW",
+      "match_reason": "Name \u2192 single property (2w): CHOPRA &",
       "prop_address": "2115 FOUNDARY DR",
       "prop_city": "KATY",
       "prop_state": "TX",
@@ -9859,8 +9859,8 @@
       "legal": "",
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVSAWE4CaeDpZTiBtjISagxgCUYZoZvn0si0kiCud7qcYWVVF6Z23J8HtY31kzvqRqsXWURQ/FHv2z2ycXGJSA0wUHYrB13T6A5bxHYTc2qmzE3kL62L4nn4acvpEW5nnTw==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=DALE+COURTNEY+JANA%2C+ROGERS+PAMELA+ANN%2C+ROGERS+RICHARD",
-      "match_confidence": "MEDIUM",
-      "match_reason": "Name \u2192 single property (3w): DALE COURTNEY JANA",
+      "match_confidence": "LOW",
+      "match_reason": "Name \u2192 single property (2w): DALE COURTNEY",
       "prop_address": "1626 OLD ORCHARD LN",
       "prop_city": "SEABROOK",
       "prop_state": "TX",
@@ -10792,8 +10792,8 @@
       "legal": "",
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVUvGRnq0DDGFhO511m/kDcSLG+pS2hA/onEGcTlTNg3QKHP7CxwNN0+SZzRqNYmp3foPFIlq65RkHyHbzg4R68ZKQJkQUEwWZmG9g9ryJT1Mr/EE901yB8247hHYxLxp7A==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=HAPPY+HOME+LEGACY+LLC%2C+LOPES+MARY",
-      "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): HAPPY HOME",
+      "match_confidence": "MEDIUM",
+      "match_reason": "Name \u2192 single property (3w): HAPPY HOME LEGACY",
       "prop_address": "19719 DIAMOND HILLS LN",
       "prop_city": "KATY",
       "prop_state": "TX",
@@ -11045,7 +11045,7 @@
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVZN0rVeDlWoY4IzqQHMNlliOQY2msr37bB0oIX/iPv0tNmyYciOkmyR2h3p3YJqHB4XbDGvtO64At0COHhijfYmLmaS6eXebCCRN+qt85sO4OiDDjPRFFONwQGT3nuPX+A==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=FLETCHER+DALE%2C+FLETCHER+REBECCA%2C+KLEIN+JULIA",
       "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): JULIA KLEIN",
+      "match_reason": "Name \u2192 single property (2w): JULIA, KLEIN",
       "prop_address": "1523 SILVERPINES RD",
       "prop_city": "HOUSTON",
       "prop_state": "TX",
@@ -12222,8 +12222,8 @@
       "legal": "",
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVUT0XW79Fe0JmIxDmSB/erVzhT6X6a59OyrCq2gBOSqEAw4jQhSHPJpBTus1AOGQkXtWKzydQ13GLMDWQHBcErwbG/VgvV9s72mr8M+S/CaLVX/bJsrowXYa92HSUyTuQQ==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=CRANFORD+JEFFERY+JUSTIN%2C+DEVLUGT+ANTHONIO",
-      "match_confidence": "MEDIUM",
-      "match_reason": "Name \u2192 single property (3w): CRANFORD JEFFERY JUSTIN",
+      "match_confidence": "LOW",
+      "match_reason": "Name \u2192 single property (2w): CRANFORD JEFFERY",
       "prop_address": "4420 ALAMANCE DR",
       "prop_city": "BAYTOWN",
       "prop_state": "TX",
@@ -14184,7 +14184,7 @@
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVWjbzqxJJXgx7uzXq3rd+gexhBiFHhE11jJh6BoKvcCQfW+gGa/e0d01C7TpwwnS4DvYOCXYoBYBALDVIeYGTfcQMGA/C8zBi4lRk5w4pwt2kAeepAZtmPq/2y7cuJMfSg==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=ALVAREZ+BEATRICE+MARIE%2C+DIAZ+DANIEL+SANCHEZ%2C+YAMAMOTO+CARLOS",
       "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): CARLOS YAMAMOTO",
+      "match_reason": "Name \u2192 single property (2w): CARLOS, YAMAMOTO",
       "prop_address": "2231 SAXON DR",
       "prop_city": "HOUSTON",
       "prop_state": "TX",
@@ -14644,7 +14644,7 @@
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVXnZWkyLXmFcExWmbpcw6tSRqTIfpLuEjTXUwDqsZl+vfrW5Sxl4HaZOoh3K9Ssl8N6sMKUBWVH4WZWjV9K6JvYmj9oS+MhdI4r1ytwb1su51WH6C4nHo3SThqfMJwdHhg==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=BOOKER+F+A0161+SECTION+1",
       "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): JASON BICE",
+      "match_reason": "Name \u2192 single property (2w): JASON, BICE",
       "prop_address": "28618 FM 2920",
       "prop_city": "WALLER",
       "prop_state": "TX",
@@ -15147,8 +15147,8 @@
       "legal": "",
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVfB+AMU/COWE/2Ui7s+f0qeAzoB4OIFu1rEwlbrAIAmszXDLn8tIU1XhVlMj7ZOXEk8EYhvW4JZcbBUqF7R2Co39HgLLnyxI5wiwsy5q08UEIyPqUZPN8Rmlqq8L/ZvEVQ==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=ARK+HOME+BUYERS+LLC%2C+GUZMAN+ALBERTO%2C+GUZMAN+MAGDALENA",
-      "match_confidence": "MEDIUM",
-      "match_reason": "Name \u2192 single property (3w): ARK HOME BUYERS",
+      "match_confidence": "LOW",
+      "match_reason": "Name \u2192 single property (2w): ARK HOME",
       "prop_address": "7217 BEECHNUT ST",
       "prop_city": "HOUSTON",
       "prop_state": "TX",
@@ -15188,7 +15188,7 @@
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVRAloUGcDTCEU/H5YweJFwrtE8u7Toy6tu14AFz8x7WvBOud3rlNcvFZOM0fl/0KGaToTC64ACtufV62Pd5uPcGzncujuFnDNf0DZ5vYACnRuAMALllZohyNkjtsA/S4Qw==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=50+FINESTATE+GROUP+LLC%2C+JOVE+MIGUEL",
       "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): MIGUEL, JOVE",
+      "match_reason": "Name \u2192 single property (2w): MIGUEL JOVE",
       "prop_address": "6500 RAMPART ST 39",
       "prop_city": "HOUSTON",
       "prop_state": "TX",
@@ -15359,7 +15359,7 @@
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVeGE4gw5A0wgG+V1RqCQRvAZ3O/gDyF6Jgnb/V0jPQRjKw0aLOFwn05StWdHuoDEQoSoGhZjJS9lt11Z3wlmCYFL1YdruxgsUjAuUtgpgACEy2WwpWD91ElpWr89DPmX1w==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=LONG+LAKE+LTD%2C+NKI+EVELYN",
       "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): EVELYN NKI",
+      "match_reason": "Name \u2192 single property (2w): EVELYN, NKI",
       "prop_address": "16030 HIGHLANDER DR",
       "prop_city": "HOUSTON",
       "prop_state": "TX",
@@ -15586,8 +15586,8 @@
       "legal": "",
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVVwXbCPPfLgcYx1b12Ry2NOxGlAB/S1FKJq34ex0lIyNXY/2AApWWQu4g8XBaMf+0E3SsQLBg5U5nqKooAREwjmgGxhkn3lV3KdlFatHmT8jsadHWxwmWEXpMuTCqaBUkA==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=MARLENE+MAKRAM+PHILIPS+REVOCABLE+TRUST%2C+PHILIPS+MARLENE+MAKR",
-      "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): MARLENE MAKRAM",
+      "match_confidence": "MEDIUM",
+      "match_reason": "Name \u2192 single property (3w): MARLENE MAKRAM PHILIPS",
       "prop_address": "4251 MEADOWCHASE LN",
       "prop_city": "HOUSTON",
       "prop_state": "TX",
@@ -16965,8 +16965,8 @@
       "legal": "",
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVVnupvKOxoHBLLvsQSHU3EUYTBF4X8lRBMevdf3+E0XlJ35lgMlQP3iMwpiZ0DC/gO4EHNPC/PHyPDR/ffBlsOZyAf0nL7SsJh9PfA8VEjSNNWX67i8RtGP3Ol+UQx/BDA==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=ARIZMENDEZ+CYNTHIA+A%2C+RAMIREZ+BELDY+YASMIN%2C+RIOS+IGNACIO+RAM",
-      "match_confidence": "MEDIUM",
-      "match_reason": "Name \u2192 single property (3w): ARIZMENDEZ CYNTHIA A",
+      "match_confidence": "LOW",
+      "match_reason": "Name \u2192 single property (2w): ARIZMENDEZ CYNTHIA",
       "prop_address": "13230 FERRY HILL LN",
       "prop_city": "HOUSTON",
       "prop_state": "TX",
@@ -18082,8 +18082,8 @@
       "legal": "",
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVfy1PHhp/RW8t5wYrYQzq065SPQu5MYWSFNdQsspGAR5Re5x6MSLuSkXyJyTXz+nGNoLoaSbr4m+TG7mv4IJBekaHDsAIChpAHTSp9lFDd2FdYtqzMvZKliLbHgCj84Zqg==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=PRO+VENTURE+REALTY+LP%2C+SHIVINDER+%26+SUKHDEV+INVESTMENTS+LLC%2C+",
-      "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): PRO VENTURE",
+      "match_confidence": "MEDIUM",
+      "match_reason": "Name \u2192 single property (3w): PRO VENTURE REALTY",
       "prop_address": "16282 IMPERIAL VALLEY DR",
       "prop_city": "HOUSTON",
       "prop_state": "TX",
@@ -19064,7 +19064,7 @@
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVXA9CpFhmpX21lVoIeQOI6jv9bY4EtB9THJPzEdwd1WwHHcj2yNMb09VhxRjJHl907+r0DcMwxEvc7gLAts3TAQTdMj7JWT3jNuAm+nYjZq977+Pq2p7Lxu4iyM8UTObAQ==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=NELSON+DAWN+MARIE%2C+NELSON+RODRICK+KEITH%2C+PARENT+WILLIAM",
       "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): WILLIAM PARENT",
+      "match_reason": "Name \u2192 single property (2w): WILLIAM, PARENT",
       "prop_address": "15527 SAINT CLOUD DR",
       "prop_city": "HOUSTON",
       "prop_state": "TX",
@@ -19625,8 +19625,8 @@
       "legal": "",
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVX3tjSKfnch2GLhyXkzOREgJ2EBdt3W+WIW9p+pzVnisn018oD0MwAfogXkVj8dYNu8pXcGX+w50SaKTp/qGoK2JbjfR+Q4/ku/b4AkYSc7bDUtbZgOBDrVMDIXchvpebg==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=PNT+PROPERTY+ENTERPRISES+LLC%2C+SHEHAB-EDDIN+ALIA",
-      "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): PNT PROPERTY",
+      "match_confidence": "MEDIUM",
+      "match_reason": "Name \u2192 single property (3w): PNT PROPERTY ENTERPRISES",
       "prop_address": "8714 VICTORIAN VILLAGE DR 8714",
       "prop_city": "HOUSTON",
       "prop_state": "TX",
@@ -21174,8 +21174,8 @@
       "legal": "",
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVRVT6NRUPPNohvopmgJLz8TzCgs55TD2/bIZR4mPqFfF/Wm+VmzFSStNUN78hZER+MhKl/nF3wU6IiPYrPKT2ZqqjY4L33OpHiqTbjeSygCN5Th24kg4kHg4bqGFUJT9AQ==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=ACHIGBU+CHIBUIKE+LAWRENCE%2C+WALKER+SHANNON",
-      "match_confidence": "MEDIUM",
-      "match_reason": "Name \u2192 single property (3w): ACHIGBU CHIBUIKE LAWRENCE",
+      "match_confidence": "LOW",
+      "match_reason": "Name \u2192 single property (2w): ACHIGBU CHIBUIKE",
       "prop_address": "9516 LONDON BRIDGE STA",
       "prop_city": "HOUSTON",
       "prop_state": "TX",
@@ -21550,7 +21550,7 @@
         "Named owner": 8
       },
       "score": 58,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490404",
@@ -21590,7 +21590,7 @@
         "Named owner": 8
       },
       "score": 58,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490394",
@@ -21630,7 +21630,7 @@
         "Named owner": 8
       },
       "score": 58,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490377",
@@ -21670,7 +21670,7 @@
         "Named owner": 8
       },
       "score": 58,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490340",
@@ -21710,7 +21710,7 @@
         "Named owner": 8
       },
       "score": 58,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490275",
@@ -21750,7 +21750,7 @@
         "Named owner": 8
       },
       "score": 58,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489987",
@@ -21790,7 +21790,7 @@
         "Named owner": 8
       },
       "score": 58,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489883",
@@ -21830,7 +21830,7 @@
         "Named owner": 8
       },
       "score": 58,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489824",
@@ -21870,7 +21870,7 @@
         "Named owner": 8
       },
       "score": 58,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489751",
@@ -21910,7 +21910,7 @@
         "Named owner": 8
       },
       "score": 58,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489728",
@@ -21950,7 +21950,7 @@
         "Named owner": 8
       },
       "score": 58,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489574",
@@ -21990,7 +21990,7 @@
         "Named owner": 8
       },
       "score": 58,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489295",
@@ -22030,7 +22030,7 @@
         "Named owner": 8
       },
       "score": 58,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489265",
@@ -22123,7 +22123,7 @@
         "apn": "102-332-000-0014"
       },
       "dm_enriched_date": "2026-12-12",
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-488981",
@@ -22138,8 +22138,8 @@
       "legal": "",
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVfG1PToPtPj1Ef6Vcopk3Zwb0P4dKIE6R28vpe8RfJ6NES2aHhatXo0QWbCaZGxD5ip/uTqzf7X264Td1KZojLb0BBX/3XtG2ZVdPCz+ZyxyUrWTbyXiSEA42Bi9BvMhEg==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=LANG+VICKY+L%2C+TRANPHAM+VIETQUOC+JONATHAN",
-      "match_confidence": "MEDIUM",
-      "match_reason": "Name \u2192 single property (3w): LANG VICKY L",
+      "match_confidence": "LOW",
+      "match_reason": "Name \u2192 single property (2w): LANG VICKY",
       "prop_address": "1302 HOLLOW ASH LN",
       "prop_city": "KATY",
       "prop_state": "TX",
@@ -22231,8 +22231,8 @@
       "legal": "",
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVaS+g3oyi3XiFd5qGOhiprtt8D4sMmU380VSd0vkMUkTZn5vefb4wG1E63ADGOMSiwVJV5jzkIUoXpbb7iRk9HWc6Go2CKn8n+1SBT0ms5Q/diYzglzNySlJXGHFSFrkww==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=MCCOLLOUGH+BRIAN+E%2C+MCCOLLOUGH+NICHOLE+E%2C+VERMA+PRAVEEN%2C+VER",
-      "match_confidence": "MEDIUM",
-      "match_reason": "Name \u2192 single property (3w): MCCOLLOUGH BRIAN E",
+      "match_confidence": "LOW",
+      "match_reason": "Name \u2192 single property (2w): MCCOLLOUGH BRIAN",
       "prop_address": "10119 NAPLES CLIFF CT",
       "prop_city": "CYPRESS",
       "prop_state": "TX",
@@ -24160,8 +24160,8 @@
       "legal": "",
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVV+RvHPm+sxSeM+hAlGCAgLPyfYQTNZLSxYhe6IDhiJUY262Mxds3FZZENXdbfqsq3ulfldp+YidichigtkjFn1tJALwxHle9cs5BYT1asSkDcGFA9p62ofI/JXyRdR50A==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=HACKEDORN+JAMES+M%2C+HACKEDORN+LYNNE+L%2C+WILKENS+MARY+LEE+HACKE",
-      "match_confidence": "MEDIUM",
-      "match_reason": "Name \u2192 single property (3w): WILKENS RICHARD B",
+      "match_confidence": "LOW",
+      "match_reason": "Name \u2192 single property (2w): WILKENS RICHARD",
       "prop_address": "6201 TERWILLIGER WAY",
       "prop_city": "HOUSTON",
       "prop_state": "TX",
@@ -24401,7 +24401,7 @@
         "apn": "114-304-047-0003"
       },
       "dm_enriched_date": "2026-12-12",
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-485177",
@@ -25347,8 +25347,8 @@
       "legal": "",
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVfsvgERsKMudpxvi5AcaJYZ24AcAhclPMVAEvAUGEak33ZDunWT9KWGwqCiLKG1tSEQyBgjJ62GgEIbMnekIXNp8lqeO6uDamQXBgdz561Ntx7Y3OLyhltX5VQf3CuhCVA==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=BUTT+ARSHAD+M%2C+BUTT+FIZZA%2C+LEE+DAVID+DUPREE%2C+LEE+MONIQUE+EVE",
-      "match_confidence": "MEDIUM",
-      "match_reason": "Name \u2192 single property (3w): BUTT ARSHAD M",
+      "match_confidence": "LOW",
+      "match_reason": "Name \u2192 single property (2w): BUTT ARSHAD",
       "prop_address": "3815 KRISTIN LEE LN",
       "prop_city": "HOUSTON",
       "prop_state": "TX",
@@ -26887,8 +26887,8 @@
       "legal": "",
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVXb/pZovrc/WwXzsceQs9+un+WprVSR/JQ0GwCVwCCYabeCbp+yvCNqFAmlVI2/30EU/vPU1yGd8/4UqnF4S+AxTn/1l/fjvym8jBQspHrajYfsX3y6OL7TYvWyP1IFEzg==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=BELL+EBONI+DANIELLE%2C+DARCY+EBONI+BELL%2C+DARCY+RYAN+THOMAS%2C+ZE",
-      "match_confidence": "MEDIUM",
-      "match_reason": "Name \u2192 single property (3w): BELL EBONI DANIELLE",
+      "match_confidence": "LOW",
+      "match_reason": "Name \u2192 single property (2w): BELL EBONI",
       "prop_address": "3714 COLLEEN WOODS CIR",
       "prop_city": "HOUSTON",
       "prop_state": "TX",
@@ -27564,7 +27564,7 @@
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVSrBVhvIcv31KzQVtzzIgBRkEZZfKsCfdCaplhFbknJ/RXUITNb4Bd5T0+phf6pEc8dL83Wr9uIbrWrNOJK0e74M3AkU1twyHgX8mR4GN6akCKs4c0uuQ39lg5Oauu9Nrw==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=REINER+HOWARD+M",
       "match_confidence": "MEDIUM",
-      "match_reason": "Name \u2192 single property (3w): M, REINER HOWARD",
+      "match_reason": "Name \u2192 single property (3w): M REINER HOWARD",
       "prop_address": "2425 UNDERWOOD ST 147",
       "prop_city": "HOUSTON",
       "prop_state": "TX",
@@ -27590,7 +27590,7 @@
         "Named owner": 8
       },
       "score": 56,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-485664",
@@ -27705,7 +27705,7 @@
         "Stacked lists": 18
       },
       "score": 56,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-487611",
@@ -28333,7 +28333,7 @@
       "clerk_url": "https://www.cclerk.hctx.net/applications/websearch/RP.aspx",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=DAVIS+EDWIN",
       "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): EDWIN, DAVIS",
+      "match_reason": "Name \u2192 single property (2w): EDWIN DAVIS",
       "prop_address": "2314 ISABELLA ST",
       "prop_city": "HOUSTON",
       "prop_state": "TX",
@@ -29748,7 +29748,7 @@
         "Named owner": 8
       },
       "score": 54,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-486810",
@@ -29937,7 +29937,7 @@
       "clerk_url": "https://www.cclerk.hctx.net/applications/websearch/RP.aspx",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=EDWARDS+PAUL",
       "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): PAUL EDWARDS",
+      "match_reason": "Name \u2192 single property (2w): PAUL, EDWARDS",
       "prop_address": "7821 LAVENDER ST",
       "prop_city": "HOUSTON",
       "prop_state": "TX",
@@ -29961,7 +29961,7 @@
         "Named owner": 8
       },
       "score": 51,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490041",
@@ -30001,7 +30001,7 @@
         "Named owner": 8
       },
       "score": 51,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490040",
@@ -30041,7 +30041,7 @@
         "Named owner": 8
       },
       "score": 51,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490039",
@@ -30081,7 +30081,7 @@
         "Named owner": 8
       },
       "score": 51,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490038",
@@ -30121,7 +30121,7 @@
         "Named owner": 8
       },
       "score": 51,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490035",
@@ -30161,7 +30161,7 @@
         "Named owner": 8
       },
       "score": 51,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490034",
@@ -30201,7 +30201,7 @@
         "Named owner": 8
       },
       "score": 51,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490033",
@@ -30241,7 +30241,7 @@
         "Named owner": 8
       },
       "score": 51,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490027",
@@ -30281,7 +30281,7 @@
         "Named owner": 8
       },
       "score": 51,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490024",
@@ -30321,7 +30321,7 @@
         "Named owner": 8
       },
       "score": 51,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490022",
@@ -30414,7 +30414,7 @@
         "apn": "052-051-020-0005"
       },
       "dm_enriched_date": "2026-12-12",
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-488394",
@@ -31071,7 +31071,7 @@
         "Named owner": 8
       },
       "score": 51,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-488833",
@@ -32903,7 +32903,7 @@
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVdX2PuPN4us+2Sr2idw5SSFRENa+S6y+WqL1mKpD+Mh25NjX4/URurazqVj//NbPjhgDw4a9iMIjW3w8RuyrhxOa183mIs2DCAWBTDhxxPWB3RM6rK3IhCt7oK7pBFDRww==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=BEAZER+HOMES+TEXAS+HOLDINGS+INC%2C+BEAZER+HOMES+TEXAS+L+P%2C+MEL",
       "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): WALTER MELENDEZ",
+      "match_reason": "Name \u2192 single property (2w): WALTER, MELENDEZ",
       "prop_address": "3626 PRIMROSE TRACE LN",
       "prop_city": "SPRING",
       "prop_state": "TX",
@@ -35151,8 +35151,8 @@
       "legal": "",
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVYRJ/1qXOtpChRF9u3Zgb7k19ILfrzXOglytKxMwsGAvnp8oxnmiS0wD++ps0op2gtnxOkUdhc6102Hz6op+0Hr4RMPnIJYzSqPgP8yDUOPp2fc1+i64YJ4J5clCVovIRw==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=KINLER+LARRY+J%2C+KINLER+PATRICIA+C%2C+YERGAN+JANIS+P",
-      "match_confidence": "MEDIUM",
-      "match_reason": "Name \u2192 single property (3w): KINLER LARRY J",
+      "match_confidence": "LOW",
+      "match_reason": "Name \u2192 single property (2w): KINLER LARRY",
       "prop_address": "3122 TIMBER VILLAGE DR",
       "prop_city": "HOUSTON",
       "prop_state": "TX",
@@ -36044,7 +36044,7 @@
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVX+G7Xf6CYkScXQU4ut4lgFsu+6dVG+XyA9xf2faa9TkMCeEi1XqCLDGHhbD5LdQSrf0o5WddLxmf3sY5//5cQwaxHjEht1RkrJakCzz8jpSkv8CTedTuBioSD3Jn79nvQ==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=DORRONSORO+JOHAN%2C+GARCIA+IRENE+S",
       "match_confidence": "MEDIUM",
-      "match_reason": "Name \u2192 single property (3w): S GARCIA IRENE",
+      "match_reason": "Name \u2192 single property (3w): S, GARCIA IRENE",
       "prop_address": "5910 BELDART ST",
       "prop_city": "HOUSTON",
       "prop_state": "TX",
@@ -36832,8 +36832,8 @@
       "legal": "",
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVbtBKAbah7HwvuDcGedtsfDL04/ZNsZP3S+U7NFmGAuePbVxnK0ewJ0HxXMblpBtQJS2G62LvNTPzrj8/dlq6tVziK2GqiXqDNJ3TOzYLOaWzRqI6+1phGYmtTx4M6ILxg==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=NORTHEAST+HOUSTON+BAPTIST+CHURCH%2C+PHILLEY+COLEMAN+BUSTER%2C+PH",
-      "match_confidence": "MEDIUM",
-      "match_reason": "Name \u2192 single property (3w): NORTHEAST HOUSTON BAPTIST",
+      "match_confidence": "LOW",
+      "match_reason": "Name \u2192 single property (2w): NORTHEAST HOUSTON",
       "prop_address": "17003 MARIPOSA GROVE LN",
       "prop_city": "HUMBLE",
       "prop_state": "TX",
@@ -37449,7 +37449,7 @@
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVYXGyLoERJsqRiybsb669mMMMjuwnWVfOK1d5hGEm1qAAQhOyJNaVY19aXXobHbHPBCpbrjRO2X4VyS8nkpSgZAfJWAGwvCDk5CwvPR9mk4WuB1bgAWgmT+IPmgsiJnybQ==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=AHEARN+BRIAN%2C+SBRUSCH+JUSTIN%2C+WALSH+JOSEPH",
       "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): JOSEPH WALSH",
+      "match_reason": "Name \u2192 single property (2w): JOSEPH, WALSH",
       "prop_address": "3215 WREN VALLEY TRL",
       "prop_city": "KATY",
       "prop_state": "TX",
@@ -37522,8 +37522,8 @@
       "legal": "",
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVWnePEcHukOIeDYMh0CDgmJ+taR/KmxS7W51iIPZyynLcIFtkBOy/fY9EnjX+0OIXlcQ2jPzmynKXyXlRLQI0kqULOb5EQmi0p0cZgeQRg+Hjv8vQBP0AofV4rJrPa+C+g==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=FORMBY+AMY+L%2C+MARSHALL+DAVID%2C+MARSHALL+MELANIE%2C+THE+BRIAN+WI",
-      "match_confidence": "MEDIUM",
-      "match_reason": "Name \u2192 single property (3w): FORMBY AMY L",
+      "match_confidence": "LOW",
+      "match_reason": "Name \u2192 single property (2w): FORMBY AMY",
       "prop_address": "5524 STURBRIDGE DR",
       "prop_city": "HOUSTON",
       "prop_state": "TX",
@@ -40879,8 +40879,8 @@
       "legal": "",
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVeHOfArURx8oH1YzcBdmvmiAKGOkkNPko31MSdTpVWm6X/r20Sz6YNtXFFgnFIIMYdAm8ZKITiH1E1u5t8UtPwE6fWBfmq/fXe++NuPRtAzH0A47RTP5sXr/eVgx1pljIg==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=GOLDSBY+MATTHEW+THOMAS%2C+GOLDSBY+MEREDITH%2C+MANN+JOANNE+COERVE",
-      "match_confidence": "MEDIUM",
-      "match_reason": "Name \u2192 single property (3w): GOLDSBY MATTHEW THOMAS",
+      "match_confidence": "LOW",
+      "match_reason": "Name \u2192 single property (2w): GOLDSBY MATTHEW",
       "prop_address": "10003 LONGMONT DR",
       "prop_city": "HOUSTON",
       "prop_state": "TX",
@@ -41132,8 +41132,8 @@
       "legal": "",
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVRY6XyVf9xTAwn+aIsHaQKkpIGfjOIAr/9n9NHDYPDGl14tsh+0PCqfnjr78DaGABt6Owk/+rbCdqSBxrKn992PFkffY/t56WOL7SxSDxdYaAnZC9SzNvfZDFthHtE23Hw==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=FERGUSON+MICHAEL+L%2C+RODRIGUEZ+RONALD+GUERRA%2C+TRUJILLO+PAOLA+",
-      "match_confidence": "MEDIUM",
-      "match_reason": "Name \u2192 single property (3w): TRUJILLO PAOLA ANDREA",
+      "match_confidence": "LOW",
+      "match_reason": "Name \u2192 single property (2w): TRUJILLO PAOLA",
       "prop_address": "5227 CHERRY TALLOW TRL",
       "prop_city": "KATY",
       "prop_state": "TX",
@@ -42183,8 +42183,8 @@
       "legal": "",
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVWkK5lEzv12Vc8FMKTPDRhNGjZ4g+VAiFgUoGtWlhSyu5iE7La99RQceJzUgZWMMKU0iPwUY8dgTjL4sp8ciq/u3LXzGnk+gO8VcbOKAvghY+KzkvI7RHp4AgmjHRPht7g==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=GLASS+LESLIE+F%2C+MENDOZA+JOSE+MIGUEL%2C+MENDOZA+MARY+CRUZ",
-      "match_confidence": "MEDIUM",
-      "match_reason": "Name \u2192 single property (3w): GLASS LESLIE F",
+      "match_confidence": "LOW",
+      "match_reason": "Name \u2192 single property (2w): GLASS LESLIE",
       "prop_address": "11810 PLUM MEADOW LN",
       "prop_city": "HOUSTON",
       "prop_state": "TX",
@@ -42278,8 +42278,8 @@
       "legal": "",
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVfIcVYuTT28IGu97XXrk8SH/rBcLNLhOlwon5fDjiyt+Bc6h8oS7WWxUcH+Zszn62yArqKAWaNfaeMgL4M9ucLlN/EHQrXIv95ooCXY/96p+w1E16bT98GQXLoRAt0RhOg==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=LANHAM+ASHLEY+ALLINE%2C+LANHAM+BRIAN+CHARLES",
-      "match_confidence": "MEDIUM",
-      "match_reason": "Name \u2192 single property (3w): LANHAM ASHLEY ALLINE",
+      "match_confidence": "LOW",
+      "match_reason": "Name \u2192 single property (2w): LANHAM ASHLEY",
       "prop_address": "2356 JASON CREST LN",
       "prop_city": "LA PORTE",
       "prop_state": "TX",
@@ -42799,7 +42799,7 @@
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVU3qOTcgGwLirOn98lgqEhkEwoylerQc7tEkOjwhNNK0fjUtgNDsXreM5kKJQVIDfdzVfx5wOa6e9wZnZ3ay0lsINg8fkPx2UbUKEvyax5mxFuBp2okS93h3yPc8yJfK6g==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=SILVA+HERIBERTO+JR",
       "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): HERIBERTO SILVA",
+      "match_reason": "Name \u2192 single property (2w): HERIBERTO, SILVA",
       "prop_address": "2193 CLEMENTS SHORE LN",
       "prop_city": "LA PORTE",
       "prop_state": "TX",
@@ -44280,7 +44280,7 @@
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVXHt/xQ6IrnL7sFf9uCTH5wl5eQorBNdjBeAlBhJ8k/CQkwTKaqBno2fD2tjnUIAgvVNOY/Ujbz2fxNHyGGQLfu9DnkpYVk/Z26Kipx3j2Ol+Ezb8X14u7fKBC+ppAnmIQ==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=ALI+ZOHAIR+MURAD%2C+NELSON+STEVEN",
       "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): STEVEN NELSON",
+      "match_reason": "Name \u2192 single property (2w): STEVEN, NELSON",
       "prop_address": "16606 LA AVENIDA DR",
       "prop_city": "HOUSTON",
       "prop_state": "TX",
@@ -44811,7 +44811,7 @@
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVQAzQdcuRJqiXo0psGoA426kazCb0jqoeS8+nneSjLnLnhfDkvtnJ2k0AU2+VL0PT2d4E5yoAQA2XHiCWYJZlXhMZhPZvDeol1O9ybXmDjNpqK46BgXf6qfmS8ejLpOANA==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=ALMARALES+YURIXANDER+SANCHEZ%2C+SIMS+SHARRON",
       "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): SHARRON SIMS",
+      "match_reason": "Name \u2192 single property (2w): SHARRON, SIMS",
       "prop_address": "4738 BANNING DR",
       "prop_city": "HOUSTON",
       "prop_state": "TX",
@@ -48197,7 +48197,7 @@
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVa5SP3hzJ3/uY2ahANmmAcOFxCSVobn/sLU4B56yLyFFvtMixrKJjoCELOWqWTCAOEJMYkX0uiZDbGEsC2mCPeTBxo0bjfRy0WEY89+r+EJY9CcI3eBfF+lLqVadf8+aHw==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=BRICENO+ELIZABETH+NICOLE%2C+BRICENO+JOSE+ANTONIO%2C+LINDSEY+DALE",
       "match_confidence": "MEDIUM",
-      "match_reason": "Name \u2192 single property (3w): W LINDSEY RONALD",
+      "match_reason": "Name \u2192 single property (3w): W, LINDSEY RONALD",
       "prop_address": "2422 WEBSTER RANCH RD",
       "prop_city": "FRIENDSWOOD",
       "prop_state": "TX",
@@ -50056,8 +50056,8 @@
       "legal": "",
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVetYlBTezchkh7m1+p4ngaU0IYWGPWaYJ56dOg0kHkDwjjYZxqLOKQ7qqvE37BJcsxvTWfWZM21GFcvFHhrqNmCA+tdo55yFdGnvSEK/y3EVFCtlZUzllJtSP0HpZkxzBg==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=BURBANO+ARTHUR+R%2C+BURBANO+CHERYL+L%2C+CORNEJO+ROSA%2C+MORALES+DA",
-      "match_confidence": "MEDIUM",
-      "match_reason": "Name \u2192 single property (3w): BURBANO ARTHUR R",
+      "match_confidence": "LOW",
+      "match_reason": "Name \u2192 single property (2w): BURBANO ARTHUR",
       "prop_address": "8103 HURST FOREST DR",
       "prop_city": "HUMBLE",
       "prop_state": "TX",
@@ -50151,8 +50151,8 @@
       "legal": "",
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVdG6/PgPlJyqHBFfYfOwL5L+I3FrxJSIBZnZ/wMdsnOMa5mLZZ4dQXCQu++kE00w0Ivk9Yq+NLtbbK0MCNfHPi8kTgE6mqbRFjjEnPc6G9bo6/zY2xoDdhyobY7D6XSeYQ==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=HUNTLEY+DANIEL+T%2C+HUNTLEY+MARGARET+A%2C+LOWRY+BRIAN+CARL",
-      "match_confidence": "MEDIUM",
-      "match_reason": "Name \u2192 single property (3w): HUNTLEY DANIEL T",
+      "match_confidence": "LOW",
+      "match_reason": "Name \u2192 single property (2w): HUNTLEY DANIEL",
       "prop_address": "1735 LES TALLEY DR",
       "prop_city": "SEABROOK",
       "prop_state": "TX",
@@ -50337,8 +50337,8 @@
       "legal": "",
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVUYnWZWGQjEjLXrQFtbdfWw89RwRpMhzgftV5+i/avJLFlkXsn4HK1mRy71GecgrBn9PieBWpA//SogSRy/uTUMYHwxycd2KCSfjPGIqfqSd1ihIGSA5PevHtgjPs4eyPA==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=ADAMS+MARLENE+DANCER%2C+LIGHTHILL+PROPERTIES+TWO+LLC%2C+URSELL+C",
-      "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): ADAMS MARLENE",
+      "match_confidence": "MEDIUM",
+      "match_reason": "Name \u2192 single property (3w): ADAMS MARLENE DANCER",
       "prop_address": "1846 ARLINGTON ST",
       "prop_city": "HOUSTON",
       "prop_state": "TX",
@@ -50941,8 +50941,8 @@
       "legal": "",
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVRSePrrEKAg253t7jYjVhAjtqDntdg+uwkFbQ8iv3CcTWLYsBknPpPSQSA9rbzKUdYUKHCzl5UWjKdaXsXRe0/QBptY6AoQnh2vcU/fX5+h9WuXfdLoqIFlVfPue1FxREQ==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=MEINECKE+BETTY+J%2C+SPARKS+LILLIAN",
-      "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): MEINECKE BETTY",
+      "match_confidence": "MEDIUM",
+      "match_reason": "Name \u2192 single property (3w): MEINECKE BETTY J",
       "prop_address": "11807 S BRENTON KNOLL DR",
       "prop_city": "TOMBALL",
       "prop_state": "TX",
@@ -51181,7 +51181,7 @@
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVR8KZGljdLwIdj5Jr84vdpU2NIrknQXzt5QDG5kSFUiXu49QxxI5/PG6KmzWKw39vmZcDzOmHHr8oQXDN79KEwYHG7DcR1v1knAjyG3/eN5qfv2hv1pYJw5/g0e7NC88xQ==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=BUTLER+AARON%2C+BUTLER+NATASHA+EVETTE%2C+HENDERSON+ERIC",
       "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): ERIC HENDERSON",
+      "match_reason": "Name \u2192 single property (2w): ERIC, HENDERSON",
       "prop_address": "19826 SUNDANCE DR",
       "prop_city": "HUMBLE",
       "prop_state": "TX",
@@ -51275,8 +51275,8 @@
       "legal": "",
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVRXI91kNjL/KGfFXEo1YpwUy2Zk4Y4pyZREeDkm9cCwq292iLY957yZGp38LxgSbTGil+iAPfIdxy3dBTx61Rc78qgBRGXc3wB74xvM9rYyayH2EVCV99dAO9w+7RFZiPw==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=GALOUA+RAOUFA+F%2C+VALDES+LUIS+ENRIQUE+CAPIRO",
-      "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): GALOUA RAOUFA",
+      "match_confidence": "MEDIUM",
+      "match_reason": "Name \u2192 single property (3w): GALOUA RAOUFA F",
       "prop_address": "20403 CHATFIELD BEND WAY",
       "prop_city": "KATY",
       "prop_state": "TX",
@@ -52189,8 +52189,8 @@
       "legal": "",
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVUfSOzm3o/EvJcPhVtrM4fq32RK1p9faYCYt88ejDdCsYf17s6mk3uxsw8Bkl/00NOb9xmC7sY12dTmbLIt/Zv95qdr3WvhNcxQAwAVMQll4DH4fcflOXr4WQ4i/a+BfaQ==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=KRATOCHVIL+ANTHONY+L%2C+KRATOCHVIL+M+KATHERINE+ROE%2C+RASHID+KAM",
-      "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): KRATOCHVIL ANTHONY",
+      "match_confidence": "MEDIUM",
+      "match_reason": "Name \u2192 single property (3w): KRATOCHVIL ANTHONY L",
       "prop_address": "6226 PAISLEY ST",
       "prop_city": "HOUSTON",
       "prop_state": "TX",
@@ -52347,8 +52347,8 @@
       "legal": "",
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVQaopNCu5MhXdgYb49f+qSiVLX20Ox8fN4pbk8brTxQCw4kvU/lAB5F0A48ab8C0HvIh/FhZWVlKCJJXZ0Mq4wXpcrVTI02I5h1gzya2ws2T+TUm4yOj5kK8uzg0V4TrOg==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=BROWN+GERIDA+N%2C+ISLAM+NOORUL%2C+ISLAM+SHAZ",
-      "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): BROWN GERIDA",
+      "match_confidence": "MEDIUM",
+      "match_reason": "Name \u2192 single property (3w): BROWN GERIDA N",
       "prop_address": "1226 WELCH ST",
       "prop_city": "HOUSTON",
       "prop_state": "TX",
@@ -53727,8 +53727,8 @@
       "legal": "",
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVV6vxYIQY2R2UJ/u7DERzgpztWqcxJKRjrOSxgLSQUedvaoS5V8SEGrzPTrmvINFCfWFc2Zyv5b0W9fR+Ss0BhFWSyeOPnyr7CGUvmjPwg7ahWuyyWV5Iypza/Y4KIwasw==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=MITCHELL+ALEXANDER+K%2C+MITCHELL+CAROLINE+E%2C+SCARBBROUGH+TERRY",
-      "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): MITCHELL ALEXANDER",
+      "match_confidence": "MEDIUM",
+      "match_reason": "Name \u2192 single property (3w): MITCHELL ALEXANDER K",
       "prop_address": "5239 DARLING ST",
       "prop_city": "HOUSTON",
       "prop_state": "TX",
@@ -54568,7 +54568,7 @@
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVftY7HUY8WNuIy67yqdyrNmFoNvhLDgjkZHe9r6/iTn3kOWg6bpNsTh90Fx9KNe/cuKadV+sDZntVRSzp2JtpNgWG+1tfl2x17e0jtyG05vnXpCeHRGF4eLi7gTNfO6ilg==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=KUMAR+RAUSHAN%2C+ROBERTS+KELSEA%2C+SINGH+AMRITA",
       "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): AMRITA SINGH",
+      "match_reason": "Name \u2192 single property (2w): AMRITA, SINGH",
       "prop_address": "18 LIBERTY BRANCH BLVD",
       "prop_city": "SPRING",
       "prop_state": "TX",
@@ -56109,7 +56109,7 @@
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVfmYSxnrhD61PjKpEmO3qrnv7fH8VAdOQszO/in/2gg8YH5hgW4t2/rRFwK2+EXM3aVG0iZei2oNSi2OMP5ln2JgFhZz47JiGodks0QnVvWgW0Foar37npDflT5eUV/N4g==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=MASTERS+SYLVIA+PINA%2C+OCHOA+ASHLEY%2C+OCHOA+ERIC",
       "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): ERIC OCHOA",
+      "match_reason": "Name \u2192 single property (2w): ERIC, OCHOA",
       "prop_address": "2319 HIALEAH DR",
       "prop_city": "HOUSTON",
       "prop_state": "TX",
@@ -56653,7 +56653,7 @@
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVR6EbGUrnrNf0jZNZr1VKd3STYK3k5mwFpB0qau9zOfHVzsqP0Hd5d9NcUZZlipJqAgu+qjQo5Z54t9ag5Go5Snb1vUFEbE0EmAUGeeJF40ZPMkQw48OUbAAoEpaP1TjZg==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=GENTRY+COLIN%2C+GENTRY+KELSEY+ANN%2C+GOMEZ+DENISE%2C+HIGGINS+PATRI",
       "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): PATRICK, HIGGINS",
+      "match_reason": "Name \u2192 single property (2w): PATRICK HIGGINS",
       "prop_address": "5123 TORCHLIGHT DR",
       "prop_city": "HOUSTON",
       "prop_state": "TX",
@@ -56826,7 +56826,7 @@
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVbw4SG+I7nwSOe09XXxDV4I7heLChQ80de9HPy55yLPnvtAKY/NA6ov3I4eB+FrC0bxUlWqjcrgjalREDRdnUKrX2/Ifb3VgnjBW4G81D9v9jI/6Hj79BvZtIueVaIUEvg==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=3CS+SHARPE+STREET+LLC%2C+JIMENEZ+KATHIA+STEPHANIE%2C+JIMENEZ+YOL",
       "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): YOLANDA, JIMENEZ",
+      "match_reason": "Name \u2192 single property (2w): YOLANDA JIMENEZ",
       "prop_address": "9615 CONCORD LN",
       "prop_city": "HOUSTON",
       "prop_state": "TX",
@@ -57856,8 +57856,8 @@
       "legal": "",
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVR48UkVGk6EFuTPXwPw8VKRUpxn+BYyxxAGoy5eXAK4tmPJ34trZp0EKos51jYXIgC+kdNXHnsSQa4VfImCYHokeGfwTWMGHLrRC2hAaYfHuzjnipqYm9QeFkUJza0xepQ==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=ADAMS+KRISTI+M%2C+ADAMS+STEVEN+C%2C+CHERRY+JOHN%2C+CHERRY+KATIE+D",
-      "match_confidence": "MEDIUM",
-      "match_reason": "Name \u2192 single property (3w): ADAMS KRISTI M",
+      "match_confidence": "LOW",
+      "match_reason": "Name \u2192 single property (2w): ADAMS KRISTI",
       "prop_address": "6023 VERDE PLACE LN",
       "prop_city": "KATY",
       "prop_state": "TX",
@@ -58964,8 +58964,8 @@
       "legal": "",
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVc7V7uZexv/EtnJK6FC53RG8N7jeNi4hoDrIa8bcRhJFrWWxFMngmigeVerh/bImEXbcbgTz81i5t78VlrnwQTciX2rgUd8C4NRW8seWdWRwFeMnoDm7q/bo1AeTcqQ9zQ==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=LEONARD+DAVID+R%2C+LOPEZ+JESUS%2C+LOPEZ+LISSETTE%2C+PATLY+B+LEONAR",
-      "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): LEONARD DAVID",
+      "match_confidence": "MEDIUM",
+      "match_reason": "Name \u2192 single property (3w): LEONARD DAVID R",
       "prop_address": "12614 BRAZOS BEND TRL",
       "prop_city": "HUMBLE",
       "prop_state": "TX",
@@ -60159,7 +60159,7 @@
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVQSCB8y3uY6qtKsVL6i5MyQIYEAVEncbXUe7lGgjZ2G20wx9+avnxWdgP8cMgS9zjNySCjmYIqAmNqsVI8u1gCW0bmsEckAgr2JK/Ph5UpGl0II8V9bewq7tFfv5BXQBMQ==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=LENNAR+HOMES+OF+TEXAS+LAND+AND+CONSTRUCTION+LTD%2C+U+S+HOME+LL",
       "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): LARRY WARD",
+      "match_reason": "Name \u2192 single property (2w): LARRY, WARD",
       "prop_address": "10414 WOLBROOK ST",
       "prop_city": "HOUSTON",
       "prop_state": "TX",
@@ -62164,8 +62164,8 @@
       "legal": "",
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVfsj2ukZrDHWzNxGSKQhiCX98C+AXdF+fVrjqrgxBQ3+4ejQ5eO++Ye1GyE5wN2ipCzSOdLEmFLkPt6SkSmDDVTWoXKzvViQUJiMokyE7/y4wmYuW7GL34AcZ5QCm0issg==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=ALDRETE+ROBERT+S%2C+ALDRETE+SANJUANITA%2C+KORSMO-FINSAAS+JOHN+RO",
-      "match_confidence": "MEDIUM",
-      "match_reason": "Name \u2192 single property (3w): ALDRETE ROBERT S",
+      "match_confidence": "LOW",
+      "match_reason": "Name \u2192 single property (2w): ALDRETE ROBERT",
       "prop_address": "20603 SHADOW MILL CT",
       "prop_city": "KATY",
       "prop_state": "TX",
@@ -62401,8 +62401,8 @@
       "legal": "",
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVeLa7LWKKngsDAZITcT8TmRIODsmgx696rOgY1vglsrcI9S1FFLvgownGEU3vzClaz7cXFUqQ1f0dTJzOdQcxsJ2penHR5v2OpTXwBPMVTdvo5N9jngOVI40Xo3HhPbf3g==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=TERRY+CHRISTI+N%2C+VELASQUEZ+KAYLA%2C+VELASQUEZ+SANDRA",
-      "match_confidence": "MEDIUM",
-      "match_reason": "Name \u2192 single property (3w): TERRY CHRISTI N",
+      "match_confidence": "LOW",
+      "match_reason": "Name \u2192 single property (2w): TERRY CHRISTI",
       "prop_address": "24103 KINGDOM ISLE LN",
       "prop_city": "KATY",
       "prop_state": "TX",
@@ -64572,7 +64572,7 @@
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVTE3hIHn7gqr4KA+O2SEiYEXP/y+LMT2soyQmJpxbVuFZC+pwai76wujH7/7YTZ98dWhMU1MAPYl3gosMPGwRuLUrtqqzHI9gTB+XvWvtT8eBVe1M1t1TxDKDawg4vzJ3Q==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=CHEN+NINA+MAE+TEJADA%2C+LE+THANH+HUYEN+KIM%2C+NGUYEN+PHUONG+VAN",
       "match_confidence": "MEDIUM",
-      "match_reason": "Name \u2192 single property (3w): VAN, NGUYEN PHUONG",
+      "match_reason": "Name \u2192 single property (3w): VAN NGUYEN PHUONG",
       "prop_address": "10918 COURTNEY BEND CIR",
       "prop_city": "HOUSTON",
       "prop_state": "TX",
@@ -65353,7 +65353,7 @@
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVRhgh1sjsktgkHUgKLhIwqJjFwStyDRLjd9hIvrY4LexIYyVbc9H1qhN1/5TLi5OBRzLJ8JzaICjtRfZFfpk8eZcwavQB2ZcqI2AraUmoCP/9xeUKISdwCBnzdbUZdeC8A==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=LEE+DAISY",
       "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): DAISY LEE",
+      "match_reason": "Name \u2192 single property (2w): DAISY, LEE",
       "prop_address": "25031 LAKECREST MANOR DR",
       "prop_city": "HOUSTON",
       "prop_state": "TX",
@@ -66319,8 +66319,8 @@
       "legal": "",
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVVJCI1a8RidMXmuhQnOJxsIf9I7jDr9yG2+nDmPnkXtKbvn4tmRr4bdUjr6OHL2xeU9/mNJGFE/hLkIejaC7CsKnzQSpG8hWzIy5udtWf4132XSR19wP/GTMX+bLKWKybA==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=DEIBEL+DANA+R%2C+KALIDAS+PRAHLAD",
-      "match_confidence": "MEDIUM",
-      "match_reason": "Name \u2192 single property (3w): DEIBEL DANA R",
+      "match_confidence": "LOW",
+      "match_reason": "Name \u2192 single property (2w): DEIBEL DANA",
       "prop_address": "20410 LAKE SPRING CT",
       "prop_city": "CYPRESS",
       "prop_state": "TX",
@@ -66414,8 +66414,8 @@
       "legal": "",
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVVhmKSJjXyISpdubO94bZt8Nmlmkop5kPFVG0Tn/rupTFHsuIBWncz4IAe3WsOvW4JWaeflUjy0XSGfo24mRrzbnCdu3YDp5aQDtiYzH/7dA9N/oIaGsREMNop9V8M5uHg==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=BRENT+OLIVIA%2C+CLUTCH+CITY+ENTERPRISE+LLC%2C+MONTERO+CLEOPATRA+",
-      "match_confidence": "MEDIUM",
-      "match_reason": "Name \u2192 single property (3w): SPIKES JOHN RAY",
+      "match_confidence": "LOW",
+      "match_reason": "Name \u2192 single property (2w): SPIKES JOHN",
       "prop_address": "23005 APPLE ARBOR DR",
       "prop_city": "SPRING",
       "prop_state": "TX",
@@ -67011,7 +67011,7 @@
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVSLA/GDc5N++GOADVwE50mq0UKgCnO+4gb5ZU5ngdNOYoha2n10fs6V6cE8M9096vLLE+WbnjAq78K1Rg29BE4thnT+dXguzwpsdolepkjfA43J20a5oFEFG72friic4yA==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=3321+ALBANS+LLC%2C+LEE+CAROLYN+B%2C+LEE+DAVID+J",
       "match_confidence": "MEDIUM",
-      "match_reason": "Name \u2192 single property (3w): J, LEE DAVID",
+      "match_reason": "Name \u2192 single property (3w): J LEE DAVID",
       "prop_address": "5023 BRIARBEND DR",
       "prop_city": "HOUSTON",
       "prop_state": "TX",
@@ -67432,8 +67432,8 @@
       "legal": "",
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVXy9zpz00HtPC47AFI7mF0Nl2rrI5xoXlHP8i5dbRIurn41RofodzYZrkXhCvz/vUTVq/q/ISNfsdzMY8h930Y98gbSp9+mjQXMte9cV2eGWblfw5P1VAq1XiUnGxv7OFg==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=HEPP+CHRISTOPHER+AUSTIN%2C+MALONE+MEGAN+KAY%2C+MCNABB+LINDY",
-      "match_confidence": "MEDIUM",
-      "match_reason": "Name \u2192 single property (3w): HEPP CHRISTOPHER AUSTIN",
+      "match_confidence": "LOW",
+      "match_reason": "Name \u2192 single property (2w): HEPP CHRISTOPHER",
       "prop_address": "11418 BUSH CLOVER DR",
       "prop_city": "CYPRESS",
       "prop_state": "TX",
@@ -67604,8 +67604,8 @@
       "legal": "",
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVeYIchnJFUIMzZrpm22fbyeKFDPMlG49BhMpQSSrEodsNSXC3BFWjBfO9183KmYmBQE4Hk1cyhAcVIXDS8Fq0XEYcwKydF5yNpjMQZw/7QemWN1Ih/iqqN3SS3v5twHcYA==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=SPRAGGINS+CLEATUS+WAYNE%2C+SPRAGGINS+KATHY+LOUANNE%2C+VOIGT+BRIA",
-      "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): SPRAGGINS CLEATUS",
+      "match_confidence": "MEDIUM",
+      "match_reason": "Name \u2192 single property (3w): SPRAGGINS CLEATUS WAYNE",
       "prop_address": "17730 ABBY LN",
       "prop_city": "SPRING",
       "prop_state": "TX",
@@ -67886,8 +67886,8 @@
       "legal": "",
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVQpFXTPPTUoDH1JAPBI0sXsGcuqiO9YNJErS7g+7ORhkjYilfDLYbjRME6ZVPL+Wx9dLpNutN6PVT1ZBDvUWh3m/LJrtnorbPDAR5JiuoeicgO1o53IgzCx+IKbNe09yVw==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=CATALANOTTO+KATHRYN+SUE%2C+CATALANOTTO+MICHAEL+PAUL+EST%2C+MENDO",
-      "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): CATALANOTTO KATHRYN",
+      "match_confidence": "MEDIUM",
+      "match_reason": "Name \u2192 single property (3w): CATALANOTTO KATHRYN SUE",
       "prop_address": "4714 TOWERMONT LN",
       "prop_city": "SPRING",
       "prop_state": "TX",
@@ -69701,7 +69701,7 @@
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVavNJ0EkKfv5J4RhqGqtGg9bpa/DOGmRtTjymBR3oVKcfLUPqecCuHdhvmMFenIQ8U0pjZphGJj8tM0Hinqcv4CuY0rthgIVaRobqIzGaQxdaH+TMA82bNYsyVW2thJJPQ==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=LENZ+LACHELLE%2C+OLIVER+CHRISTINA%2C+OLIVER+JOHN",
       "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): JOHN, OLIVER",
+      "match_reason": "Name \u2192 single property (2w): JOHN OLIVER",
       "prop_address": "842 MAPLEWOOD FALLS CT",
       "prop_city": "HOUSTON",
       "prop_state": "TX",
@@ -71322,7 +71322,7 @@
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVTX228A6jNGoB6nlGZVZxQM7H+0UK1uHcPid5MnF+owNBCUtYLczCK9QKd2skd487ZI5F/OHHOdeQzkeZ+5QdkE3sLfh1gHXQ9swf54zTN6wFCiMM/7sQRk76olxI0efew==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=EDWARDS+HALLIE+R%2C+EDWARDS+JACOB+W%2C+EPPENGER+SYNETTRA%2C+JOHNSO",
       "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): NICHOLAS JOHNSON",
+      "match_reason": "Name \u2192 single property (2w): NICHOLAS, JOHNSON",
       "prop_address": "8914 SHADY VISTA LN",
       "prop_city": "HOUSTON",
       "prop_state": "TX",
@@ -71726,7 +71726,7 @@
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVVGgo/7L3Yd8dxXV3P0xIuqwU9hAGRcecEDUz02+/r1FHUuh5l1WzIKvKz7d1U1ZywMn15G6RK6LXsIjkiNYHewOj0rHuA1wdZczDJYglsXXNhS8dyfYZ33AbtomLVH+zw==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=GONZALEZ+GLENDA%2C+MERITAGE+HOMES+OF+TEXAS+LLC%2C+NUNEZ+LUIS",
       "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): LUIS, NUNEZ",
+      "match_reason": "Name \u2192 single property (2w): LUIS NUNEZ",
       "prop_address": "18318 HIGH SUMMIT LN",
       "prop_city": "CYPRESS",
       "prop_state": "TX",
@@ -71969,8 +71969,8 @@
       "legal": "",
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVRrqWJSaiit2AaF6phpIoqnqPdSQrVZowUyq13ESpwwmcDl4gTF5GPK8UCxp2zx8cJ6yy4pF9qvSmPETVDXphqq0oOrsWF594hQ9DtNmx4MosIxj3A3X2093x5rqYOi4ZQ==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=BARBLES+BARBARA+S%2C+MANN+DHARMPREET+SINGH%2C+MANN+MUNINDER+KAUR",
-      "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): BARBLES BARBARA",
+      "match_confidence": "MEDIUM",
+      "match_reason": "Name \u2192 single property (3w): BARBLES BARBARA S",
       "prop_address": "5819 INWOOD PARK CT",
       "prop_city": "HOUSTON",
       "prop_state": "TX",
@@ -72413,8 +72413,8 @@
       "legal": "",
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVVxU8UelsVJYVpu2LFcBrluzwjUwxM2BxpqGl7vFdjfR7n33l8E5yqsb1A6pMVxTsc4nnXrIN6MOToOcgTRmyuic/1UglH0J8kYck75wLy9eO2qhFVp9SwIkLrt7Utdcdg==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=BOZARTH+BARBARA+D%2C+BOZARTH+MICHAEL+L%2C+TRAN+NHUNG",
-      "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): BOZARTH BARBARA",
+      "match_confidence": "MEDIUM",
+      "match_reason": "Name \u2192 single property (3w): BOZARTH BARBARA D",
       "prop_address": "16410 AVENPLACE RD",
       "prop_city": "TOMBALL",
       "prop_state": "TX",
@@ -72648,8 +72648,8 @@
       "legal": "",
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVVvds3Tcnk8IK1FNTx8UXcelGtRFOhlTJakjrzYkWYV9HoGPtDoTdV5iba6oWFrgbkn6RrHKhYDiHITe3GNnz7tBmT3VihFCQ8S7bc90/IOy8oU16Aw/I7iBQUL6bEArjA==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=LO+TAK+MING%2C+LO+YUET+YING%2C+OPEN+HOUSE+TEXAS+REALTY+%26+INVESTM",
-      "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): LO TAK",
+      "match_confidence": "MEDIUM",
+      "match_reason": "Name \u2192 single property (3w): LO TAK MING",
       "prop_address": "2426 FLORAL RIDGE DR",
       "prop_city": "SPRING",
       "prop_state": "TX",
@@ -73411,7 +73411,7 @@
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVTbahUeg45kCt88uK4PlSO5uXVHzTtDPFcOTWoN99aPxPtWtmueixCfyK4n3o2WJYk/n2SaFyS/RE0M4EjhbtdfsQerB5xCajqytl+0XB7ziEoNedFYBNc5gjVuupAfN9A==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=HOUSTON+HABITAT+FOR+HUMANITY+INC%2C+MEZA+EDWIN",
       "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): EDWIN, MEZA",
+      "match_reason": "Name \u2192 single property (2w): EDWIN MEZA",
       "prop_address": "15807 BRETT CREEK CT",
       "prop_city": "CYPRESS",
       "prop_state": "TX",
@@ -73673,7 +73673,7 @@
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVQsaetUywdfcU6JPFQmEpsdx7I6G+y39aiC149lMaZXjkO7lpw55YCt8sp30e1q4EG047GLrdEPTzvzhyg1qpygwsAM8aeFg+y24MQczVxtCJ37zzmsmC8ftlfJc5St+6g==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=OPENDOOR+PROPERTY+TRUST+I%2C+ROMERO+OMAR",
       "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): OMAR, ROMERO",
+      "match_reason": "Name \u2192 single property (2w): OMAR ROMERO",
       "prop_address": "8203 PLUM LAKE DR",
       "prop_city": "HOUSTON",
       "prop_state": "TX",
@@ -74824,8 +74824,8 @@
       "legal": "",
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVZCpILyky19jJDZmfH1VJJQKr+iKoTNw0S1GL3ZZddPUCaNjTHAJe5tbXcXGIs8nEuRcdaCLFJZ/qD9v3ViCMkopdEizEyyBy3n2DaV7WFHb4eZOxPU6YH4BO6hUFUhAQw==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=CARUSO+JARED+BENJAMIN%2C+CARUSO+JENNIFER%2C+CRESS+CORY",
-      "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): CARUSO JARED",
+      "match_confidence": "MEDIUM",
+      "match_reason": "Name \u2192 single property (3w): CARUSO JARED BENJAMIN",
       "prop_address": "2726 PAINTED SUNRISE TRL",
       "prop_city": "HOUSTON",
       "prop_state": "TX",
@@ -75388,8 +75388,8 @@
       "legal": "",
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVYfemUSgXNCNEc1XUiDVNiBpByxnexglyUbMbd/jamRRSfv7/dyhSsA4qdvRZeay0PfZRoeuHYW7dMWb8cBV4neeUvHxePH3cw//XRocF3yAAARsrRDMHy3pizUs4oZUAw==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=CARLSON+DOUGLAS+C%2C+CARLSON+MAUREEN%2C+COLACO+SANTANO",
-      "match_confidence": "MEDIUM",
-      "match_reason": "Name \u2192 single property (3w): CARLSON DOUGLAS C",
+      "match_confidence": "LOW",
+      "match_reason": "Name \u2192 single property (2w): CARLSON DOUGLAS",
       "prop_address": "4623 SILHOUETTE DR",
       "prop_city": "KATY",
       "prop_state": "TX",
@@ -75809,8 +75809,8 @@
       "legal": "",
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVbHzE5yAw/o5utRPGdPj5Yn+Zc1ti/Y8MS5X8SbIi43Gu7TEUaR1egqhwoNXP2VLZozftLElQ2/p32OvqUZ/CZxqIoz6mnANb/n0DqGJ+8ee3Qgu2nN8VmUgLW1VQkbodA==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=PETROSINO+JOSEPH+FRANK+JR%2C+ZAM+EMMA%2C+ZHAO+ZHIWEI",
-      "match_confidence": "MEDIUM",
-      "match_reason": "Name \u2192 single property (3w): PETROSINO JOSEPH FRANK",
+      "match_confidence": "LOW",
+      "match_reason": "Name \u2192 single property (2w): PETROSINO JOSEPH",
       "prop_address": "11606 MONTMARTE BLVD",
       "prop_city": "HOUSTON",
       "prop_state": "TX",
@@ -76749,7 +76749,7 @@
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVTiWcVIrmD8t6WaMbGtyMKYuat+0ZmFQExhwYyi05oyhWUHnSCAEy1Srp1EOhOOsZRMm52PyUmDsEzfFjvXubB/JUkCnBMp22iVaJOSyDHX61qOskQLsVFLczF8bHcUs7g==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=COSTELLO+MICHAEL+JOSEPH+JR%2C+HART+JOHN",
       "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): JOHN, HART",
+      "match_reason": "Name \u2192 single property (2w): JOHN HART",
       "prop_address": "1716 DART ST",
       "prop_city": "HOUSTON",
       "prop_state": "TX",
@@ -76824,7 +76824,7 @@
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVVhSNUl+1INEn6N742dnKXPJqbnwLWQXXp/6ii59dsiyPr4Mvo2jHH1zuWmMxzNhioBueJ6LRtHr2XQPjcOORr9VxSHWp1Tq7rpFd0SGMhZcqbtwPLaPSir1xpGj1/yctA==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=GONZALEZ+JOSE+C%2C+LONG+LAKE+LTD%2C+OVALLE+MIGUEL+JR",
       "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): MIGUEL OVALLE",
+      "match_reason": "Name \u2192 single property (2w): MIGUEL, OVALLE",
       "prop_address": "11111 CLEARFIELD DR",
       "prop_city": "HOUSTON",
       "prop_state": "TX",
@@ -77235,7 +77235,7 @@
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVcaNSSKF+sTjqUydaDsrlI0lODYdJ380L3UJHQMa/zcc6/kpMkZiDt76Typ5h1s4NFkLSpdkVRldk/hFP0o6kyIvVISngeF0z9t18IMbGExrdmBSt7m7BRnYUFH5nYolHg==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=HERNANDEZ+GLORIA+STEPHANIE+COY%2C+LEON+MIGUEL",
       "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): MIGUEL, LEON",
+      "match_reason": "Name \u2192 single property (2w): MIGUEL LEON",
       "prop_address": "4426 CANNONGATE DR",
       "prop_city": "SPRING",
       "prop_state": "TX",
@@ -77883,7 +77883,7 @@
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVYi4yEeNWAo7hCka7YJoS+l8vQrpIRg8M7lO+7/qoWMSUswbaYUMEmf1VRRs+yOqzq+jasZ/zlA3pf5BqP9O2uRngAw2xxez69ZSEzkrdNevHm3K3d1N30YQnGS3PJb/DQ==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=NGUYEN+TRANG%2C+URIBE+PAUL",
       "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): PAUL URIBE",
+      "match_reason": "Name \u2192 single property (2w): PAUL, URIBE",
       "prop_address": "13715 CLEAR TRAIL LN",
       "prop_city": "HOUSTON",
       "prop_state": "TX",
@@ -78918,7 +78918,7 @@
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVQFr7Sw2h8Syv+Cz3lFqxrd1BGjowcgbKzUHEbVyxNLJJHZRdiwCKeqbzJpov70+hxqPQ2BGhrV0VUt4Qq9B17+xapLxn3ne53CotsqEud3oID9YH274ijO4CqcMVdnHqA==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=CARLUCCI-POWELL+MARY+LOU%2C+HIGHLAND+HOMES-HOUSTON+LLC%2C+POWELL",
       "match_confidence": "MEDIUM",
-      "match_reason": "Name \u2192 single property (3w): W, POWELL JAMES",
+      "match_reason": "Name \u2192 single property (3w): W POWELL JAMES",
       "prop_address": "15611 DIANA LN",
       "prop_city": "HOUSTON",
       "prop_state": "TX",
@@ -81086,8 +81086,8 @@
       "legal": "",
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVaM5fiOsdJnkzS4aGljuyAhMPtqPAvLJc+n6iqfgofV/fFC2/ZT8JE9KfF5j89XEaqS4FEmo+w2pZ/WNPxnyOaF4w+rRFPo9pFf0cCsNDku0JKtdaJhhXXzIcI6ALo3kkA==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=BRIMBERRY+FLORENCE+A%2C+MANGIAMELI+THERESA%2C+PIZALATE+LEONARD",
-      "match_confidence": "MEDIUM",
-      "match_reason": "Name \u2192 single property (3w): BRIMBERRY FLORENCE A",
+      "match_confidence": "LOW",
+      "match_reason": "Name \u2192 single property (2w): BRIMBERRY FLORENCE",
       "prop_address": "1413 WINROCK BLVD",
       "prop_city": "HOUSTON",
       "prop_state": "TX",
@@ -81861,7 +81861,7 @@
         "Named owner": 8
       },
       "score": 48,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490759",
@@ -81900,7 +81900,7 @@
         "Named owner": 8
       },
       "score": 48,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490751",
@@ -81939,7 +81939,7 @@
         "Named owner": 8
       },
       "score": 48,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490696",
@@ -81978,7 +81978,7 @@
         "Named owner": 8
       },
       "score": 48,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490679",
@@ -82017,7 +82017,7 @@
         "Named owner": 8
       },
       "score": 48,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490401",
@@ -82056,7 +82056,7 @@
         "Named owner": 8
       },
       "score": 48,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490344",
@@ -82095,7 +82095,7 @@
         "Named owner": 8
       },
       "score": 48,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490301",
@@ -82134,7 +82134,7 @@
         "Named owner": 8
       },
       "score": 48,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490288",
@@ -82173,7 +82173,7 @@
         "Named owner": 8
       },
       "score": 48,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490237",
@@ -82212,7 +82212,7 @@
         "Named owner": 8
       },
       "score": 48,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490153",
@@ -82251,7 +82251,7 @@
         "Named owner": 8
       },
       "score": 48,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489960",
@@ -82290,7 +82290,7 @@
         "Named owner": 8
       },
       "score": 48,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489946",
@@ -82329,7 +82329,7 @@
         "Named owner": 8
       },
       "score": 48,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489922",
@@ -82368,7 +82368,7 @@
         "Named owner": 8
       },
       "score": 48,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489907",
@@ -82407,7 +82407,7 @@
         "Named owner": 8
       },
       "score": 48,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489853",
@@ -82446,7 +82446,7 @@
         "Named owner": 8
       },
       "score": 48,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489838",
@@ -82485,7 +82485,7 @@
         "Named owner": 8
       },
       "score": 48,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489700",
@@ -82524,7 +82524,7 @@
         "Named owner": 8
       },
       "score": 48,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489648",
@@ -82563,7 +82563,7 @@
         "Named owner": 8
       },
       "score": 48,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489368",
@@ -82602,7 +82602,7 @@
         "Named owner": 8
       },
       "score": 48,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489239",
@@ -82641,7 +82641,7 @@
         "Named owner": 8
       },
       "score": 48,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489164",
@@ -85878,7 +85878,7 @@
         "Named owner": 8
       },
       "score": 44,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-483292",
@@ -85957,7 +85957,7 @@
         "Named owner": 8
       },
       "score": 44,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-488720",
@@ -86450,7 +86450,7 @@
         "apn": "126-564-007-0003"
       },
       "dm_enriched_date": "2026-12-12",
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-488256",
@@ -90281,7 +90281,7 @@
       "clerk_url": "https://www.cclerk.hctx.net/applications/websearch/RP.aspx",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=BAILEY+VANESSA",
       "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): VANESSA BAILEY",
+      "match_reason": "Name \u2192 single property (2w): VANESSA, BAILEY",
       "prop_address": "8018 GROW LN",
       "prop_city": "HOUSTON",
       "prop_state": "TX",
@@ -92324,7 +92324,7 @@
       "clerk_url": "https://www.cclerk.hctx.net/applications/websearch/RP.aspx",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=SOLIS+ROGELIO",
       "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): ROGELIO, SOLIS",
+      "match_reason": "Name \u2192 single property (2w): ROGELIO SOLIS",
       "prop_address": "11918 BLUE ISLAND DR",
       "prop_city": "HOUSTON",
       "prop_state": "TX",
@@ -92920,7 +92920,7 @@
       "clerk_url": "https://www.cclerk.hctx.net/applications/websearch/RP.aspx",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=HOWELL+MARK",
       "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): MARK, HOWELL",
+      "match_reason": "Name \u2192 single property (2w): MARK HOWELL",
       "prop_address": "12702 GAYLAWOOD DR",
       "prop_city": "HOUSTON",
       "prop_state": "TX",
@@ -94779,7 +94779,7 @@
       "clerk_url": "https://www.cclerk.hctx.net/applications/websearch/RP.aspx",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=TAMEZ+JACOBO",
       "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): JACOBO TAMEZ",
+      "match_reason": "Name \u2192 single property (2w): JACOBO, TAMEZ",
       "prop_address": "2619 EVERGREEN DR",
       "prop_city": "HOUSTON",
       "prop_state": "TX",
@@ -95854,7 +95854,7 @@
       "clerk_url": "https://www.cclerk.hctx.net/applications/websearch/RP.aspx",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=HARRIS+JAMIE",
       "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): JAMIE HARRIS",
+      "match_reason": "Name \u2192 single property (2w): JAMIE, HARRIS",
       "prop_address": "1318 HEIGHTS DR",
       "prop_city": "KATY",
       "prop_state": "TX",
@@ -96270,7 +96270,7 @@
       "clerk_url": "https://www.cclerk.hctx.net/applications/websearch/RP.aspx",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=ESAN+SAMUEL",
       "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): SAMUEL, ESAN",
+      "match_reason": "Name \u2192 single property (2w): SAMUEL ESAN",
       "prop_address": "5411 BAYLEYS CT",
       "prop_city": "KATY",
       "prop_state": "TX",
@@ -97245,7 +97245,7 @@
       "clerk_url": "https://www.cclerk.hctx.net/applications/websearch/RP.aspx",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=CARDENAS+BENITO+SR",
       "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): BENITO, CARDENAS",
+      "match_reason": "Name \u2192 single property (2w): BENITO CARDENAS",
       "prop_address": "7619 OAK VISTA ST",
       "prop_city": "HOUSTON",
       "prop_state": "TX",
@@ -97455,7 +97455,7 @@
         "Named owner": 8
       },
       "score": 41,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490055",
@@ -97494,7 +97494,7 @@
         "Named owner": 8
       },
       "score": 41,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490054",
@@ -97533,7 +97533,7 @@
         "Named owner": 8
       },
       "score": 41,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490053",
@@ -97572,7 +97572,7 @@
         "Named owner": 8
       },
       "score": 41,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490052",
@@ -97611,7 +97611,7 @@
         "Named owner": 8
       },
       "score": 41,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490051",
@@ -97650,7 +97650,7 @@
         "Named owner": 8
       },
       "score": 41,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490050",
@@ -97689,7 +97689,7 @@
         "Named owner": 8
       },
       "score": 41,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490047",
@@ -97728,7 +97728,7 @@
         "Named owner": 8
       },
       "score": 41,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490046",
@@ -97767,7 +97767,7 @@
         "Named owner": 8
       },
       "score": 41,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490042",
@@ -97806,7 +97806,7 @@
         "Named owner": 8
       },
       "score": 41,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490030",
@@ -97845,7 +97845,7 @@
         "Named owner": 8
       },
       "score": 41,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490029",
@@ -97884,7 +97884,7 @@
         "Named owner": 8
       },
       "score": 41,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490026",
@@ -97923,7 +97923,7 @@
         "Named owner": 8
       },
       "score": 41,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490025",
@@ -97962,7 +97962,7 @@
         "Named owner": 8
       },
       "score": 41,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490023",
@@ -98001,7 +98001,7 @@
         "Named owner": 8
       },
       "score": 41,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490021",
@@ -98040,7 +98040,7 @@
         "Named owner": 8
       },
       "score": 41,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490016",
@@ -98079,7 +98079,7 @@
         "Named owner": 8
       },
       "score": 41,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490011",
@@ -98118,7 +98118,7 @@
         "Named owner": 8
       },
       "score": 41,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-488395",
@@ -98937,7 +98937,7 @@
         "Named owner": 8
       },
       "score": 41,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490552",
@@ -98976,7 +98976,7 @@
         "Named owner": 8
       },
       "score": 41,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490395",
@@ -99015,7 +99015,7 @@
         "Named owner": 8
       },
       "score": 41,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-488709",
@@ -133811,7 +133811,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9130",
@@ -133852,7 +133852,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9131",
@@ -133893,7 +133893,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9132",
@@ -133934,7 +133934,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9133",
@@ -133975,7 +133975,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9134",
@@ -134016,7 +134016,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9135",
@@ -134057,7 +134057,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9136",
@@ -134098,7 +134098,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9137",
@@ -134139,7 +134139,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9138",
@@ -134180,7 +134180,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9139",
@@ -134221,7 +134221,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9140",
@@ -134262,7 +134262,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9141",
@@ -134303,7 +134303,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9142",
@@ -134344,7 +134344,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9143",
@@ -134385,7 +134385,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9144",
@@ -134426,7 +134426,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9145",
@@ -134467,7 +134467,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9146",
@@ -134508,7 +134508,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9147",
@@ -134549,7 +134549,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9148",
@@ -134590,7 +134590,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9188",
@@ -134631,7 +134631,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9189",
@@ -134672,7 +134672,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9190",
@@ -134713,7 +134713,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9191",
@@ -134754,7 +134754,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9192",
@@ -134795,7 +134795,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9193",
@@ -134836,7 +134836,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9194",
@@ -134877,7 +134877,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9195",
@@ -134918,7 +134918,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9196",
@@ -134959,7 +134959,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9197",
@@ -135000,7 +135000,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9198",
@@ -135041,7 +135041,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9199",
@@ -135082,7 +135082,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9200",
@@ -135123,7 +135123,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9201",
@@ -135164,7 +135164,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9202",
@@ -135205,7 +135205,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9203",
@@ -135246,7 +135246,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9204",
@@ -135287,7 +135287,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9205",
@@ -135328,7 +135328,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9206",
@@ -135369,7 +135369,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9207",
@@ -135410,7 +135410,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9208",
@@ -135451,7 +135451,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9209",
@@ -135492,7 +135492,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9210",
@@ -135533,7 +135533,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9211",
@@ -135574,7 +135574,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9149",
@@ -135615,7 +135615,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9150",
@@ -135656,7 +135656,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9212",
@@ -135697,7 +135697,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9213",
@@ -135738,7 +135738,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9214",
@@ -135779,7 +135779,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9215",
@@ -135820,7 +135820,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9216",
@@ -135861,7 +135861,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9217",
@@ -135902,7 +135902,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9218",
@@ -135943,7 +135943,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9219",
@@ -135984,7 +135984,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9220",
@@ -136025,7 +136025,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9186",
@@ -136066,7 +136066,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9187",
@@ -136107,7 +136107,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9168",
@@ -136148,7 +136148,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9169",
@@ -136189,7 +136189,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9170",
@@ -136230,7 +136230,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9171",
@@ -136271,7 +136271,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9172",
@@ -136312,7 +136312,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9173",
@@ -136353,7 +136353,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9174",
@@ -136394,7 +136394,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9175",
@@ -136435,7 +136435,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9176",
@@ -136476,7 +136476,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9177",
@@ -136517,7 +136517,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9178",
@@ -136558,7 +136558,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9179",
@@ -136599,7 +136599,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9180",
@@ -136640,7 +136640,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9181",
@@ -136681,7 +136681,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9182",
@@ -136722,7 +136722,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9183",
@@ -136763,7 +136763,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9184",
@@ -136804,7 +136804,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9185",
@@ -136845,7 +136845,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9221",
@@ -136886,7 +136886,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9222",
@@ -136927,7 +136927,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9223",
@@ -136968,7 +136968,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9224",
@@ -137009,7 +137009,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9225",
@@ -137050,7 +137050,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9151",
@@ -137091,7 +137091,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9152",
@@ -137132,7 +137132,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9153",
@@ -137173,7 +137173,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9154",
@@ -137214,7 +137214,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9155",
@@ -137255,7 +137255,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9156",
@@ -137296,7 +137296,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9230",
@@ -137337,7 +137337,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9231",
@@ -137378,7 +137378,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9157",
@@ -137419,7 +137419,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9158",
@@ -137460,7 +137460,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9159",
@@ -137501,7 +137501,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9160",
@@ -137542,7 +137542,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9161",
@@ -137583,7 +137583,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9162",
@@ -137624,7 +137624,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9163",
@@ -137665,7 +137665,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9253",
@@ -137706,7 +137706,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9164",
@@ -137747,7 +137747,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9165",
@@ -137788,7 +137788,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9166",
@@ -137829,7 +137829,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9167",
@@ -137870,7 +137870,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9252",
@@ -137911,7 +137911,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9226",
@@ -137952,7 +137952,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9227",
@@ -137993,7 +137993,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9228",
@@ -138034,7 +138034,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9229",
@@ -138075,7 +138075,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9247",
@@ -138116,7 +138116,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9248",
@@ -138157,7 +138157,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9249",
@@ -138198,7 +138198,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9250",
@@ -138239,7 +138239,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9251",
@@ -138280,7 +138280,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9262",
@@ -138321,7 +138321,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9263",
@@ -138362,7 +138362,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9264",
@@ -138403,7 +138403,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9265",
@@ -138444,7 +138444,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9266",
@@ -138485,7 +138485,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9267",
@@ -138526,7 +138526,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9254",
@@ -138567,7 +138567,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9255",
@@ -138608,7 +138608,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9256",
@@ -138649,7 +138649,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9257",
@@ -138690,7 +138690,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9258",
@@ -138731,7 +138731,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9268",
@@ -138772,7 +138772,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9269",
@@ -138813,7 +138813,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9232",
@@ -138854,7 +138854,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9233",
@@ -138895,7 +138895,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9234",
@@ -138936,7 +138936,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9235",
@@ -138977,7 +138977,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9236",
@@ -139018,7 +139018,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9237",
@@ -139059,7 +139059,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9238",
@@ -139100,7 +139100,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9239",
@@ -139141,7 +139141,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9240",
@@ -139182,7 +139182,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9241",
@@ -139223,7 +139223,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9242",
@@ -139264,7 +139264,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9243",
@@ -139305,7 +139305,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9244",
@@ -139346,7 +139346,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9245",
@@ -139387,7 +139387,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9246",
@@ -139428,7 +139428,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9259",
@@ -139469,7 +139469,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9260",
@@ -139510,7 +139510,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9261",
@@ -139551,7 +139551,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9270",
@@ -139592,7 +139592,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9271",
@@ -139633,7 +139633,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9272",
@@ -139674,7 +139674,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9273",
@@ -139715,7 +139715,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9274",
@@ -139756,7 +139756,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9275",
@@ -139797,7 +139797,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9276",
@@ -139838,7 +139838,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9277",
@@ -139879,7 +139879,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9278",
@@ -139920,7 +139920,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9279",
@@ -139961,7 +139961,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9280",
@@ -140002,7 +140002,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9281",
@@ -140043,7 +140043,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9297",
@@ -140084,7 +140084,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9298",
@@ -140125,7 +140125,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9282",
@@ -140166,7 +140166,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9283",
@@ -140207,7 +140207,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9284",
@@ -140248,7 +140248,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9285",
@@ -140289,7 +140289,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9286",
@@ -140330,7 +140330,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9287",
@@ -140371,7 +140371,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9288",
@@ -140412,7 +140412,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9289",
@@ -140453,7 +140453,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9290",
@@ -140494,7 +140494,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9291",
@@ -140535,7 +140535,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9292",
@@ -140576,7 +140576,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9293",
@@ -140617,7 +140617,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9294",
@@ -140658,7 +140658,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9295",
@@ -140699,7 +140699,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9296",
@@ -140740,7 +140740,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9299",
@@ -140781,7 +140781,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9302",
@@ -140822,7 +140822,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9301",
@@ -140863,7 +140863,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9300",
@@ -140904,7 +140904,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9303",
@@ -140945,7 +140945,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9304",
@@ -140986,7 +140986,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "FRCL-2026-9305",
@@ -141027,7 +141027,7 @@
         "New this week": 8
       },
       "score": 40,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-485902",
@@ -142084,7 +142084,7 @@
       "clerk_url": "https://www.cclerk.hctx.net/applications/websearch/RP.aspx",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=TOLLETT+LUKE+P",
       "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): CLARENCE BATISTE",
+      "match_reason": "Name \u2192 single property (2w): CLARENCE, BATISTE",
       "prop_address": "7607 PRAIRIE OAK TRL",
       "prop_city": "HUMBLE",
       "prop_state": "TX",
@@ -142255,7 +142255,7 @@
       "clerk_url": "https://www.cclerk.hctx.net/applications/websearch/RP.aspx",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=NORTH+ROBERT",
       "match_confidence": "MEDIUM",
-      "match_reason": "Name \u2192 single property (3w): F TAYLOR SAMUEL",
+      "match_reason": "Name \u2192 single property (3w): F, TAYLOR SAMUEL",
       "prop_address": "7415 SENFRONIA HILLS DR",
       "prop_city": "HOUSTON",
       "prop_state": "TX",
@@ -142376,7 +142376,7 @@
         "Named owner": 8
       },
       "score": 38,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490363",
@@ -142416,7 +142416,7 @@
         "Named owner": 8
       },
       "score": 38,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490362",
@@ -142456,7 +142456,7 @@
         "Named owner": 8
       },
       "score": 38,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490110",
@@ -142496,7 +142496,7 @@
         "Named owner": 8
       },
       "score": 38,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489964",
@@ -142536,7 +142536,7 @@
         "Named owner": 8
       },
       "score": 38,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489833",
@@ -142576,7 +142576,7 @@
         "Named owner": 8
       },
       "score": 38,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489799",
@@ -142653,7 +142653,7 @@
         "apn": "150-168-002-0019"
       },
       "dm_enriched_date": "2026-12-12",
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489742",
@@ -142693,7 +142693,7 @@
         "Named owner": 8
       },
       "score": 38,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489711",
@@ -142733,7 +142733,7 @@
         "Named owner": 8
       },
       "score": 38,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-488828",
@@ -143066,7 +143066,7 @@
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVZ+NLspsnuC9e9AlGke7stIDAc/kSATEb1bsPvaUAFVJSwb5DMi0f7StqnnwUyOVqrzQIADZE4ELUBpFgq5xvH8RpsXiWD8rrUWKpRYzfbhmDmzp0Kll27tZiGwX0PT5uQ==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=ABULAWI+MUSTAFA+S",
       "match_confidence": "MEDIUM",
-      "match_reason": "Name \u2192 single property (3w): S, ABULAWI MUSTAFA",
+      "match_reason": "Name \u2192 single property (3w): S ABULAWI MUSTAFA",
       "prop_address": "15005 FM 2100 RD",
       "prop_city": "CROSBY",
       "prop_state": "TX",
@@ -143654,7 +143654,7 @@
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVcAFh24isDZ5eIU+zbhTX/QMMTVqP6+WntimcQsQF0NqRJ3ghLDQQsvIDwlO1dOm4b6LjojklmBGLy/6NtTKPVDYC7Tal4aDm9+DQ1maxlayuMcHiJLL3FBQSn2BWOX+Ew==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=VILLARREAL+EZEQUIEL",
       "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): EZEQUIEL VILLARREAL",
+      "match_reason": "Name \u2192 single property (2w): EZEQUIEL, VILLARREAL",
       "prop_address": "4935 HIGHWAY 90",
       "prop_city": "CROSBY",
       "prop_state": "TX",
@@ -143826,7 +143826,7 @@
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVbKXSM+wDjAOsZSjGvQeSFyqs0etwco3vt537WJPONftRPaNcbntAVFiw1/6WK+Q9rGGafQSvpBMh+nVq2bzTBxztZwBvvosTRlhDGl7EDC/wsk8wj4+KZBpxT3JLshWhQ==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=RUSSELL+GARY",
       "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): GARY, RUSSELL",
+      "match_reason": "Name \u2192 single property (2w): GARY RUSSELL",
       "prop_address": "22919 HEATHERCROFT DR",
       "prop_city": "KATY",
       "prop_state": "TX",
@@ -145477,7 +145477,7 @@
         "apn": "127-191-001-0038"
       },
       "dm_enriched_date": "2026-12-12",
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-439455",
@@ -145859,7 +145859,7 @@
         "Named owner": 8
       },
       "score": 34,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490672",
@@ -145898,7 +145898,7 @@
         "Named owner": 8
       },
       "score": 34,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489776",
@@ -145937,7 +145937,7 @@
         "Named owner": 8
       },
       "score": 34,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489435",
@@ -145976,7 +145976,7 @@
         "Named owner": 8
       },
       "score": 34,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489426",
@@ -146015,7 +146015,7 @@
         "Named owner": 8
       },
       "score": 34,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-486036",
@@ -234734,7 +234734,7 @@
         "apn": "034-199-000-0314"
       },
       "dm_enriched_date": "2026-12-12",
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489268",
@@ -234811,7 +234811,7 @@
         "apn": "123-660-004-0001"
       },
       "dm_enriched_date": "2026-12-12",
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-487618",
@@ -234967,7 +234967,7 @@
         "Named owner": 8
       },
       "score": 28,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-488355",
@@ -235613,7 +235613,7 @@
         "Named owner": 8
       },
       "score": 26,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490622",
@@ -235651,7 +235651,7 @@
         "Named owner": 8
       },
       "score": 26,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490609",
@@ -235667,7 +235667,7 @@
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVaDzN640hfqFwc0v8tg/LYcVn5+CnjjqAk37EtycgwmqNeYGsUYXJRXRZ1DAp+7kY37wvtSIztJph1OTqE4rPjpOfmjNb6dWJFQoFGbBJR/xBZhb/8EPrBwaRuQPOGe7Cw==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=JONES+RAVEN",
       "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): RAVEN, JONES",
+      "match_reason": "Name \u2192 single property (2w): RAVEN JONES",
       "prop_address": "1438 BANBURY CT",
       "prop_city": "HOUSTON",
       "prop_state": "TX",
@@ -235689,7 +235689,7 @@
         "Named owner": 8
       },
       "score": 26,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490586",
@@ -235727,7 +235727,7 @@
         "Named owner": 8
       },
       "score": 26,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490567",
@@ -235765,7 +235765,7 @@
         "Named owner": 8
       },
       "score": 26,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490549",
@@ -235803,7 +235803,7 @@
         "Named owner": 8
       },
       "score": 26,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490497",
@@ -235841,7 +235841,7 @@
         "Named owner": 8
       },
       "score": 26,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490428",
@@ -235879,7 +235879,7 @@
         "Named owner": 8
       },
       "score": 26,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490398",
@@ -235917,7 +235917,7 @@
         "Named owner": 8
       },
       "score": 26,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490320",
@@ -235955,7 +235955,7 @@
         "Named owner": 8
       },
       "score": 26,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490214",
@@ -235993,7 +235993,7 @@
         "Named owner": 8
       },
       "score": 26,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490131",
@@ -236031,7 +236031,7 @@
         "Named owner": 8
       },
       "score": 26,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489744",
@@ -236069,7 +236069,7 @@
         "Named owner": 8
       },
       "score": 26,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489735",
@@ -236107,7 +236107,7 @@
         "Named owner": 8
       },
       "score": 26,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489731",
@@ -236145,7 +236145,7 @@
         "Named owner": 8
       },
       "score": 26,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489713",
@@ -236183,7 +236183,7 @@
         "Named owner": 8
       },
       "score": 26,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489689",
@@ -236221,7 +236221,7 @@
         "Named owner": 8
       },
       "score": 26,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489685",
@@ -236259,7 +236259,7 @@
         "Named owner": 8
       },
       "score": 26,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489678",
@@ -236297,7 +236297,7 @@
         "Named owner": 8
       },
       "score": 26,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489660",
@@ -236335,7 +236335,7 @@
         "Named owner": 8
       },
       "score": 26,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489586",
@@ -236373,7 +236373,7 @@
         "Named owner": 8
       },
       "score": 26,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489584",
@@ -236411,7 +236411,7 @@
         "Named owner": 8
       },
       "score": 26,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489575",
@@ -236427,7 +236427,7 @@
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVRSxNC1lhCHlrKcAYw8Fx7mmw4kpcZ5c2G8aeHaqBKvFzTNQGHwxOdCmZg+SnAwTnx+FgMulIsTndeUMEkaM7G39uDFTrRewO3w66sl9eTt7MrD/rKtmNiTxqDUUEWh1uw==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=TRAN+EVONNE",
       "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): EVONNE TRAN",
+      "match_reason": "Name \u2192 single property (2w): EVONNE, TRAN",
       "prop_address": "8407 MORITZ PASS TRL",
       "prop_city": "HOUSTON",
       "prop_state": "TX",
@@ -236449,7 +236449,7 @@
         "Named owner": 8
       },
       "score": 26,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489549",
@@ -236487,7 +236487,7 @@
         "Named owner": 8
       },
       "score": 26,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489516",
@@ -236525,7 +236525,7 @@
         "Named owner": 8
       },
       "score": 26,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489515",
@@ -236563,7 +236563,7 @@
         "Named owner": 8
       },
       "score": 26,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489499",
@@ -236601,7 +236601,7 @@
         "Named owner": 8
       },
       "score": 26,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489497",
@@ -236639,7 +236639,7 @@
         "Named owner": 8
       },
       "score": 26,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489485",
@@ -236677,7 +236677,7 @@
         "Named owner": 8
       },
       "score": 26,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489396",
@@ -236715,7 +236715,7 @@
         "Named owner": 8
       },
       "score": 26,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489376",
@@ -236753,7 +236753,7 @@
         "Named owner": 8
       },
       "score": 26,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489363",
@@ -236791,7 +236791,7 @@
         "Named owner": 8
       },
       "score": 26,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489347",
@@ -236829,7 +236829,7 @@
         "Named owner": 8
       },
       "score": 26,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489336",
@@ -236867,7 +236867,7 @@
         "Named owner": 8
       },
       "score": 26,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489335",
@@ -236905,7 +236905,7 @@
         "Named owner": 8
       },
       "score": 26,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489317",
@@ -236943,7 +236943,7 @@
         "Named owner": 8
       },
       "score": 26,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-485464",
@@ -237056,7 +237056,7 @@
         "Named owner": 8
       },
       "score": 26,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489080",
@@ -245222,7 +245222,7 @@
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVfaRxsQx5Yo/S2BZt6iOLpxlEGR6C5ay2bX7tYAQvYR+Mj/gn2JCCPH2yUeWNsXDyZ7t5boaWMWRcxwOqNgQCGscjvxgdNU3Jr6QTD3Ge5791MUOELkIw6eDHZQKoPcGNQ==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=OLIVARES+MARCO",
       "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): MARCO OLIVARES",
+      "match_reason": "Name \u2192 single property (2w): MARCO, OLIVARES",
       "prop_address": "20719 RANCH MILL LN",
       "prop_city": "CYPRESS",
       "prop_state": "TX",
@@ -246001,7 +246001,7 @@
         "Institutional owner": -25
       },
       "score": 25,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490656",
@@ -246042,7 +246042,7 @@
         "Institutional owner": -25
       },
       "score": 25,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-435988",
@@ -246114,7 +246114,7 @@
         "apn": "109-792-000-0012"
       },
       "dm_enriched_date": "2026-12-12",
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490537",
@@ -246155,7 +246155,7 @@
         "Institutional owner": -25
       },
       "score": 25,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-486174",
@@ -246288,7 +246288,7 @@
         "Institutional owner": -25
       },
       "score": 25,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490456",
@@ -246329,7 +246329,7 @@
         "Institutional owner": -25
       },
       "score": 25,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490448",
@@ -246370,7 +246370,7 @@
         "Institutional owner": -25
       },
       "score": 25,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490417",
@@ -246411,7 +246411,7 @@
         "Institutional owner": -25
       },
       "score": 25,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490182",
@@ -246452,7 +246452,7 @@
         "Institutional owner": -25
       },
       "score": 25,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490180",
@@ -246493,7 +246493,7 @@
         "Institutional owner": -25
       },
       "score": 25,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490172",
@@ -246566,7 +246566,7 @@
         "apn": "148-262-001-0001"
       },
       "dm_enriched_date": "2026-12-12",
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490009",
@@ -246607,7 +246607,7 @@
         "Institutional owner": -25
       },
       "score": 25,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490001",
@@ -246648,7 +246648,7 @@
         "Institutional owner": -25
       },
       "score": 25,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490000",
@@ -246689,7 +246689,7 @@
         "Institutional owner": -25
       },
       "score": 25,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-438112",
@@ -246805,7 +246805,7 @@
         "Institutional owner": -25
       },
       "score": 25,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489765",
@@ -246846,7 +246846,7 @@
         "Institutional owner": -25
       },
       "score": 25,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489674",
@@ -246887,7 +246887,7 @@
         "Institutional owner": -25
       },
       "score": 25,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489646",
@@ -246928,7 +246928,7 @@
         "Institutional owner": -25
       },
       "score": 25,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489639",
@@ -246969,7 +246969,7 @@
         "Institutional owner": -25
       },
       "score": 25,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489638",
@@ -247010,7 +247010,7 @@
         "Institutional owner": -25
       },
       "score": 25,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489634",
@@ -247051,7 +247051,7 @@
         "Institutional owner": -25
       },
       "score": 25,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489630",
@@ -247092,7 +247092,7 @@
         "Institutional owner": -25
       },
       "score": 25,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489629",
@@ -247107,8 +247107,8 @@
       "legal": "",
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVaxYOKQ2myQF5oWRChBeoFKOSih8Ky6tU1wyaRVAjkKnevEuXeqPH0VKyc+YlBzl2u5YVq9wVGu9kU51oFH4exrIZa+lEqKk8cbR8eRtorxUBnZVnJlus/peIFwOHF6Jxw==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=INYANGALA+DOROTHY+M%2C+OGOLLA+SIMON+P",
-      "match_confidence": "MEDIUM",
-      "match_reason": "Name \u2192 single property (3w): INYANGALA DOROTHY M",
+      "match_confidence": "LOW",
+      "match_reason": "Name \u2192 single property (2w): INYANGALA DOROTHY",
       "prop_address": "2118 SHADY BRANCH DR",
       "prop_city": "HUMBLE",
       "prop_state": "TX",
@@ -247133,7 +247133,7 @@
         "Institutional owner": -25
       },
       "score": 25,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489606",
@@ -247174,7 +247174,7 @@
         "Institutional owner": -25
       },
       "score": 25,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489596",
@@ -247215,7 +247215,7 @@
         "Institutional owner": -25
       },
       "score": 25,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489594",
@@ -247256,7 +247256,7 @@
         "Institutional owner": -25
       },
       "score": 25,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489588",
@@ -247297,7 +247297,7 @@
         "Institutional owner": -25
       },
       "score": 25,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489290",
@@ -247338,7 +247338,7 @@
         "Institutional owner": -25
       },
       "score": 25,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489111",
@@ -247752,8 +247752,8 @@
       "legal": "",
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVbamybTlbaQZCndi0wqbl1BQ/eRCDgzsx6V1hnWe9mk+1gZC1bzqCBK+QewS65Hl/3MbHEGnXfPpKmlnNAwZfExaqw5UFBj6mbz1MaVXQVVlvpaARo2CbIrxQaQw82QzKQ==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=LEFERINK+DEREK+ALBERT%2C+OPENDOOR+PROPERTY+TRUST+I",
-      "match_confidence": "MEDIUM",
-      "match_reason": "Name \u2192 single property (3w): LEFERINK DEREK ALBERT",
+      "match_confidence": "LOW",
+      "match_reason": "Name \u2192 single property (2w): LEFERINK DEREK",
       "prop_address": "20215 CREEKDALE BEND DR",
       "prop_city": "CYPRESS",
       "prop_state": "TX",
@@ -249968,8 +249968,8 @@
       "legal": "",
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVZrH2t4YlKUqqOUdxzJE3HY5/H1T/YWxkVc1988GbJ+6dABsLEZMfm9S0V+QnIMpaMMboPsfy9s1FRRRwiXaOTbkLhXGoe/cFkgY0RVL2pSJ3qmPLx/MNtUQE3gDoa7yfg==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=FONTENOT+KENNARD+DWAYNE%2C+HUBBARD+GENERRA+GEVON",
-      "match_confidence": "MEDIUM",
-      "match_reason": "Name \u2192 single property (3w): FONTENOT KENNARD DWAYNE",
+      "match_confidence": "LOW",
+      "match_reason": "Name \u2192 single property (2w): FONTENOT KENNARD",
       "prop_address": "719 ALMOND WILLOW LN",
       "prop_city": "CROSBY",
       "prop_state": "TX",
@@ -250067,8 +250067,8 @@
       "legal": "",
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVfiTCgZTfNfrmBttfty8Kpcm6bVxevwl3J7FwC5IUpAWFcK4G/DF9U41N5RNAUkhUxbX8NzgXEA48AEtOtQx7G3QP5aPcZZ5T2f73Ur0US84kmJd4zYfNbo5AusN3TyTfA==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=FATIC+KIMBERLY+ANN%2C+GUTIERREZ+ROLANDO+DANIEL",
-      "match_confidence": "MEDIUM",
-      "match_reason": "Name \u2192 single property (3w): FATIC KIMBERLY ANN",
+      "match_confidence": "LOW",
+      "match_reason": "Name \u2192 single property (2w): FATIC KIMBERLY",
       "prop_address": "531 ALASKA CEDAR DR",
       "prop_city": "CROSBY",
       "prop_state": "TX",
@@ -250861,7 +250861,7 @@
         "apn": "109-818-000-0121"
       },
       "dm_enriched_date": "2026-12-12",
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-453090",
@@ -251259,7 +251259,7 @@
         "Institutional owner": -25
       },
       "score": 21,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489064",
@@ -252704,8 +252704,8 @@
       "legal": "",
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVX4/tTvN2+aRbUGhJ3JCLS+PCoeyFndn74RE7MueEeobPaUx0nP/oDzB/8HeSHM0l1WzEQBKdukF4jyB1dpr/lIC5pO08s8TccP2aYzoRQXRZ6PBr7ClB3YpkJxHi7lkBw==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=GREENAWALT+RICHARD+B%2C+GREENAWALT+THOMAS+S+EST%2C+YALI+GROUP+LL",
-      "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): GREENAWALT RICHARD",
+      "match_confidence": "MEDIUM",
+      "match_reason": "Name \u2192 single property (3w): GREENAWALT RICHARD B",
       "prop_address": "2105 LIMRICK DR",
       "prop_city": "PEARLAND",
       "prop_state": "TX",
@@ -252796,8 +252796,8 @@
       "legal": "",
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVShzRAp+JRHqYrjbcBJh0KeJc0fpy811xaUgB5Sc5eFD+HN4fMO8/NH9FMqB74Lljyrd4ISh2WWNCr8LCdBvHmgHUSVboU+zSvpbnCbRaPBjPJU3C3QwNB95qL0lLLJKFQ==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=JOE+HART+REAL+ESTATE+GROUP+LLC%2C+SKYNET+DIGITAL+SOLUTIONS+INC",
-      "match_confidence": "MEDIUM",
-      "match_reason": "Name \u2192 single property (3w): JOE HART REAL",
+      "match_confidence": "LOW",
+      "match_reason": "Name \u2192 single property (2w): JOE HART",
       "prop_address": "5102 KINGLET ST",
       "prop_city": "HOUSTON",
       "prop_state": "TX",
@@ -253119,7 +253119,7 @@
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVecf+HcAmIad358aJJ+1iZyMePnCbHgDMxYarJR1CtwXCki8IvAnW3DiKm5ATSEZHmc/y8NezIsk1nNaJzvUa9vKdSUGRE0qTs54IkR+UlTr+V3bg3NsmbKU2xV+OeeK5w==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=HUNTINGTON+VILLAGE+COMMUNITY+ASSOCIATION+INC",
       "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): VILLAGE, HUNTINGTON",
+      "match_reason": "Name \u2192 single property (2w): VILLAGE HUNTINGTON",
       "prop_address": "9506 S DAIRY ASHFORD RD 194",
       "prop_city": "HOUSTON",
       "prop_state": "TX",
@@ -254144,7 +254144,7 @@
         "apn": "041-094-000-0030"
       },
       "dm_enriched_date": "2026-12-12",
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-480634",
@@ -257792,7 +257792,7 @@
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVUKt/LqGjmQnHlEYuofXVoB6/W1wwezr8gysitXB5YLxSmxvaEq0F+hyT5UxzxDh7udSeHr8zLMzdKV57I9GZyD3hSl7XiJFBh7Tt1I/gZo235RtR+eYfmA1pq76iJj4Ug==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=DUNHAM+POINTE",
       "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): POINTE DUNHAM",
+      "match_reason": "Name \u2192 single property (2w): POINTE, DUNHAM",
       "prop_address": "14110 MASON RD",
       "prop_city": "CYPRESS",
       "prop_state": "TX",
@@ -259013,8 +259013,8 @@
       "legal": "",
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVd2IlkAWnNZA1HaNyAftm8uM3PTSUOB7JoZBqbsn3OEvTeCmKLvGPmh4ZwhVPPbPhW9bPGwuvhiusXGTZzp877Fkc7bMbpvOnzpB1lewPTk7n2utlKH7BBVpDwYREgvaZg==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=CANARY+DAVIS-MEMORIAL+CHURCH+OF+LIVING+GOD%2C+CHURCH+OF+LIVING",
-      "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): CANARY DAVIS-MEMORIAL",
+      "match_confidence": "MEDIUM",
+      "match_reason": "Name \u2192 single property (3w): CANARY DAVIS-MEMORIAL CHURCH",
       "prop_address": "3115 MCGOWEN",
       "prop_city": "HOUSTON",
       "prop_state": "TX",
@@ -263548,7 +263548,7 @@
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVcVS2zFALOV3ApVDB9uDTF/wb6qbn+jv3ABkNWQIEV/+r2C+sdbsescVuAFs8e5wu/CPy8CVrklKgXsiMPXHgYGyJkdaYE/YtLkgRjoevPi1+KNlGZfw6bTB7oJLz+6MXA==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=HAYES+DORIS",
       "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): DORIS, HAYES",
+      "match_reason": "Name \u2192 single property (2w): DORIS HAYES",
       "prop_address": "11919 GRAMINA WAY",
       "prop_city": "HUMBLE",
       "prop_state": "TX",
@@ -264622,7 +264622,7 @@
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVUyYf1PuvRFWkCFDgv27ewV6b5KRxHepqjIcZlNLnG0sESm8lKgzXFqHHz0S/POiOp1FRC8nzwPPD0GOjTWFw+DMseo84nwPuv++dUzjE4Es7kyIa3HyqVHgNNDbdLTQ9Q==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=GUIA+EFRAIN+JR",
       "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): EFRAIN, GUIA",
+      "match_reason": "Name \u2192 single property (2w): EFRAIN GUIA",
       "prop_address": "16410 FOX CROSSING LN",
       "prop_city": "SPRING",
       "prop_state": "TX",
@@ -265710,8 +265710,8 @@
       "legal": "",
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVU4uHQ8Hs/fnjjhGCsZ4SBDZoFRWTSfx19xyA7rMwoAgeh3wnwDlqAJ3IquEd7PtgDF5fPscCnP0t0aMzRc38w6kCayX42z6I268Uv1hU727TNpPfS+0lBoIt7mWwkJOhA==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=CHIMENE+JAYME+RAY%2C+HARKOR+HOMES+LLC",
-      "match_confidence": "MEDIUM",
-      "match_reason": "Name \u2192 single property (3w): CHIMENE JAYME RAY",
+      "match_confidence": "LOW",
+      "match_reason": "Name \u2192 single property (2w): CHIMENE JAYME",
       "prop_address": "12823 HIGHLAND HILLS DR",
       "prop_city": "CYPRESS",
       "prop_state": "TX",
@@ -266603,8 +266603,8 @@
       "legal": "",
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVUIorBe/LaURIgqfyeo9960kGLg6CYprt5v5jw8M/X3ck0xf+bvU44u2yelCwwhDSViGLwTKiXM+DAyM7hfSVF7jdQXXPb8+1XEAf766CoWuoh3Tgs5/Vnt9pqwdOcMIjw==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=LABARRE+MAURA+C%2C+LABARRE+RONALD+L%2C+MCCLAIN+ELISE%2C+THE+ESTATE",
-      "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): LABARRE MAURA",
+      "match_confidence": "MEDIUM",
+      "match_reason": "Name \u2192 single property (3w): LABARRE MAURA C",
       "prop_address": "2207 BANCROFT ST 902",
       "prop_city": "HOUSTON",
       "prop_state": "TX",
@@ -268460,8 +268460,8 @@
       "legal": "",
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVdulc42jzkxv4w2r/D7hYfmJ1tK5H1iN/MrBvzPhCN/ugKKD3JwDrPLBeYEwU1n0nY5yohbUwvL8XlMXBOWhUQNvTd2HlGft8WSZBZoHddCrjT1HHyZQ1piogl+6TraEcQ==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=IP+PETER+B%2C+IP+SABRINA+T%2C+SWAIM+L+BRENT%2C+SWAIM+LAURIE+S%2C+SWA",
-      "match_confidence": "MEDIUM",
-      "match_reason": "Name \u2192 single property (3w): IP PETER B",
+      "match_confidence": "LOW",
+      "match_reason": "Name \u2192 single property (2w): IP PETER",
       "prop_address": "1409 POST OAK BLVD 1403",
       "prop_city": "HOUSTON",
       "prop_state": "TX",
@@ -268865,8 +268865,8 @@
       "legal": "",
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVSZ7eyvro6iz7dpX1dHOW2vlI2LAEx2tbRmAr7P80Xtlt2guwMk1MbfTQXlTZaJ+FjABin5bbNMGDtYNHYlaRQRiY2x5Muco2GDiN8HUL1vCY45hhYqPgqKt15sRFPQufg==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=FRIEDBERG+PHILIP+G%2C+MARCACCIO+DINO%2C+PHILIP+G+FRIEDBERG+LIVIN",
-      "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): PHILIP G",
+      "match_confidence": "MEDIUM",
+      "match_reason": "Name \u2192 single property (3w): PHILIP G FRIEDBERG",
       "prop_address": "2125 WINROCK BLVD 38",
       "prop_city": "HOUSTON",
       "prop_state": "TX",
@@ -271062,7 +271062,7 @@
         "apn": "117-389-008-0001"
       },
       "dm_enriched_date": "2026-12-12",
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-451634",
@@ -271524,7 +271524,7 @@
         "apn": "115-228-000-0025"
       },
       "dm_enriched_date": "2026-12-12",
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-450666",
@@ -271539,8 +271539,8 @@
       "legal": "",
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVdnN4w5+5E5qms+XN738bhBRK3qeh7o8qxjjZb36gH2tenxvOv9yzBVtZlLrV9mWUQp3rmUCEDV0xvrHDAy3elbBCb6aJUsrWvyaPILsHSUD869O8vHxovuPxRr6T1mORw==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=BARRY+KUMAR+NIRMAL+AND+GARGI+DEVI+NIRMAL+REVOCABLE+LIVING+TR",
-      "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): BARRY KUMAR",
+      "match_confidence": "MEDIUM",
+      "match_reason": "Name \u2192 single property (3w): BARRY KUMAR NIRMAL",
       "prop_address": "15314 TYSOR PARK LN",
       "prop_city": "HOUSTON",
       "prop_state": "TX",
@@ -271875,7 +271875,7 @@
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVfWL/icd1DLJqyymAZDzaGbMpaGlrDD2D23+hY6brAAJEIkKBB9rQ1Fg5ntNWh8+If8UFfRpswTtEWMz9LLRfPZvM/TT+7Q6fiShfvQzm3MvxVF9xhw2R+nF4cxPvG5+4Q==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=BRAEBURN+VALLEY+HOMEOWNERS+ASSOCIATION",
       "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): VALLEY BRAEBURN",
+      "match_reason": "Name \u2192 single property (2w): VALLEY, BRAEBURN",
       "prop_address": "8533 TWIN HILLS DR",
       "prop_city": "HOUSTON",
       "prop_state": "TX",
@@ -272035,8 +272035,8 @@
       "legal": "",
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVfIPTGkw1AFc+qFL5o3OiUZU9HLhZleG/3exQ8AUdq9ihP7VnrdV2epdnipXilUUwt4uVxwhEdgN8M4SwjNqQiqKimQiZytb8TBaHWHu2PUdR0kLxnrEHvdxm+OkQCk+vw==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=KL+LB+BUY+3+LLC%2C+TNHC+HOUSTON+LP%2C+TNHC+TEXAS+HOLDINGS+GP+LLC",
-      "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): KL LB",
+      "match_confidence": "MEDIUM",
+      "match_reason": "Name \u2192 single property (3w): KL LB BUY",
       "prop_address": "23510 STEELY THICKET TRL",
       "prop_city": "TOMBALL",
       "prop_state": "TX",
@@ -272965,8 +272965,8 @@
       "legal": "",
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVWe9DrNZyRMu5LnIOxv2h+hQxm9ABUBzYd5hbsMoiV6UnrHndP1YYcCmLppeZr5UYT2dqe1YJ1Hao9JunNVbKNOZLCaq+YkJIXUibMuY8P2RBu2NST5ry7Khd1JzfoZfLA==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=BROWN+CAPITAL+LLLP%2C+BROWN+CAPITAL+MANAGEMENT+LLC%2C+SKYLEX+PRO",
-      "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): BROWN CAPITAL",
+      "match_confidence": "MEDIUM",
+      "match_reason": "Name \u2192 single property (3w): BROWN CAPITAL LLLP",
       "prop_address": "20703 TUCKERTON RD",
       "prop_city": "CYPRESS",
       "prop_state": "TX",
@@ -273583,8 +273583,8 @@
       "legal": "",
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVYAZBnAduRqWyR02kMF9RtYBC6B7V7T1l7bdFsuwBNyXcV1LrwRJn+kWrpcHeCYx4Pr9kbgfcNMDqVLjaGmJFZU4wMtGIVLMlmF6yCcNeDvfdsHtxDHtJZx8yzaGNNp/dw==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=ESSENTIAL+BAZAAR+INC%2C+GRIFFITH+%26+ROSE+INVESTMENTS+INC",
-      "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): GRIFFITH &",
+      "match_confidence": "MEDIUM",
+      "match_reason": "Name \u2192 single property (3w): GRIFFITH & ROSE",
       "prop_address": "8700 RICHMOND AVE",
       "prop_city": "HOUSTON",
       "prop_state": "TX",
@@ -273687,7 +273687,7 @@
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVQRA4S1HmaMwIWQH5973+EBh/avHM9vz5d5yEewJ69icbr7kkg00fSbvYAYdXKQ9ZjRwRWYdu9TpNlgULAFoM9FqeswLph9KavpMNqcpZpKopIot7F2huQZO99WISpYKpQ==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=BARRETT+BLAKE%2C+FLYING+HORSE+LLC",
       "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): HORSE, FLYING",
+      "match_reason": "Name \u2192 single property (2w): HORSE FLYING",
       "prop_address": "8 LITTLE SORRELL CT",
       "prop_city": "HOUSTON",
       "prop_state": "TX",
@@ -274164,7 +274164,7 @@
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVcqBxTIN9a+PnzMiqoSZAeSXABST3UcJUmjyeC3OTp54QFNG7E4OoSpHlbGKY/OdWs6adBVzDYlsTqYyZcE7/+TAEr8TKPzUL3MSeKNA2OlHrV/unUEZjC9cBv5Ik3KYRA==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=QUINOA+HOLDINGS+LLC",
       "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): HOLDINGS QUINOA",
+      "match_reason": "Name \u2192 single property (2w): HOLDINGS, QUINOA",
       "prop_address": "14231 BATHURST DR",
       "prop_city": "HOUSTON",
       "prop_state": "TX",
@@ -275959,8 +275959,8 @@
       "legal": "",
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVcFyRupO6j9p0Orf1pJRv7PtTGQZioDdjTkvfuMAj/PcTgi9V+2fjWLeC2+krrlZVo9GvR0Fqht6kT9N9c2ZMqX+pNFRf8Pmgf4Tk8bT8tdIJhWWuHhSqzyLOAwKunqIGw==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=FOBB+ANTHONY+M%2C+FOBB+CANDICE+BLOUNT",
-      "match_confidence": "MEDIUM",
-      "match_reason": "Name \u2192 single property (3w): FOBB ANTHONY M",
+      "match_confidence": "LOW",
+      "match_reason": "Name \u2192 single property (2w): FOBB ANTHONY",
       "prop_address": "18215 SUNSET ELM DR",
       "prop_city": "CYPRESS",
       "prop_state": "TX",
@@ -276316,8 +276316,8 @@
       "legal": "",
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVTnAgIZfNCzPZlT+6rHWQU3n24fRUqVeZpngEAPsQPYc7Ue5hNXGRoq+T0aiFD5SK+PE1SWg7pzyzz4I80uhcudBOwxzi6EI5WFqVrFqKYVJHDIe7KJoeRlbQJhylUI+OQ==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=AUSTIN+STACY+K%2C+LABORDE+LINDA%2C+STACY+K+AUSTIN+LIVING+TRUST",
-      "match_confidence": "MEDIUM",
-      "match_reason": "Name \u2192 single property (3w): AUSTIN STACY K",
+      "match_confidence": "LOW",
+      "match_reason": "Name \u2192 single property (2w): AUSTIN STACY",
       "prop_address": "7 BRAKENDALE PL",
       "prop_city": "SPRING",
       "prop_state": "TX",
@@ -278594,8 +278594,8 @@
       "legal": "",
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVSM40fUzWoS5rhCzgVCrQTthvxeYPpYvlzYhJS2qqLwLM8qBNcxotn7Dm8rUVEHc9iFmMrODP01CHlmm+eMQNSKOy4rO1Bg4qBtl7f3gSr+ffFAvwKUFgdmcsBchluM1QA==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=LEGENDRE+HEIDI+H%2C+LEGENDRE+RHORER+EDWARD%2C+LEON+YIMY+RODRIGO+",
-      "match_confidence": "MEDIUM",
-      "match_reason": "Name \u2192 single property (3w): LEGENDRE HEIDI H",
+      "match_confidence": "LOW",
+      "match_reason": "Name \u2192 single property (2w): LEGENDRE HEIDI",
       "prop_address": "2909 NEWINGTON LN",
       "prop_city": "HOUSTON",
       "prop_state": "TX",
@@ -278987,8 +278987,8 @@
       "legal": "",
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVU1mvk+iNe1KRnfFZs8vOzfrAD4nlnw1vggURXmvmVcHi//QRznuV0szJGmX9lQbdUICYZyHSIKhs6JE1/oN5hKHaN2i/gV1FpGZV/sPhIHbXamtrSPWmWeH4igjqG/fpg==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=BHULLAR+SUKHDEEP+S%2C+GD+FLIPS+LLC",
-      "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): BHULLAR SUKHDEEP",
+      "match_confidence": "MEDIUM",
+      "match_reason": "Name \u2192 single property (3w): BHULLAR SUKHDEEP S",
       "prop_address": "10015 LYNETTE FALLS",
       "prop_city": "HOUSTON",
       "prop_state": "TX",
@@ -279905,8 +279905,8 @@
       "legal": "",
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVZXZr++3fNVCk8EOI2TqnY5YHc4QFtE7J8/GfcUHkeRUxqFP/f4Qv5FOZyKr03BezXiqT1jm2JeXrjNDVpPpgR6dxH2eWLwFBNR2uaRUHmjB0PzFyhB0rYqvLrzVIN4opA==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=HERNANDEZ+CHARLIE+JERONIMO%2C+HERNANDEZ+MARIA+DEL+CARMEN",
-      "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): HERNANDEZ CHARLIE",
+      "match_confidence": "MEDIUM",
+      "match_reason": "Name \u2192 single property (3w): HERNANDEZ CHARLIE JERONIMO",
       "prop_address": "17323 MASONRIDGE DR",
       "prop_city": "HOUSTON",
       "prop_state": "TX",
@@ -280317,8 +280317,8 @@
       "legal": "",
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVeMqvOJ8S82xfBDWSLGtLFnhwwFWQDkUUsK9Y/b1QaZC/t5OgmopvDdWxJFB8Nz+u9ZkeuSN82XOV5NOU7EnxJElhjqhdhpEVOZIMpEfSMj9LDtsthpDz+ykC2mnAGYCYw==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=17730+GARNERCREST+DRIVE+L+L+C",
-      "match_confidence": "MEDIUM",
-      "match_reason": "Name \u2192 single property (3w): 17730 GARNERCREST DRIVE",
+      "match_confidence": "LOW",
+      "match_reason": "Name \u2192 single property (2w): 17730 GARNERCREST",
       "prop_address": "17730 GARNERCREST DR",
       "prop_city": "HOUSTON",
       "prop_state": "TX",
@@ -281159,8 +281159,8 @@
       "legal": "",
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVd0CEz1NxnZEsu9dc3EuwTEUM+0vgxzYrLt9F5cfXj/pcVC+9D51SRhw/uA98ppSBge5wNyB/ZOOpkj1HIZGbSsv3Aq+eQ7CrZwGLJdICuConDKFhBnmLha46gAfuSuKmw==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=SANDOVAL+DANILO+A%2C+SANDOVAL+JUDESKA",
-      "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): SANDOVAL DANILO",
+      "match_confidence": "MEDIUM",
+      "match_reason": "Name \u2192 single property (3w): SANDOVAL DANILO A",
       "prop_address": "3606 MAPLE PASS CT",
       "prop_city": "KATY",
       "prop_state": "TX",
@@ -281671,8 +281671,8 @@
       "legal": "",
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVeBJA4A+u0t5IR8qLHAs9dFXOvgBjRkncoD2CzI2GJjCw187yeGePdKvjiSUP0HN1uDdEQ+74rvxwm88yCFaW7iC9oN8rWEl25SW3npqUJxZC8dbnnIjmQKKGfmPPVlG+Q==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=CARL+RAY+MARBURGER+TRUST%2C+GUEST+LESLIE+RENE%2C+MARBURGER+CARL+",
-      "match_confidence": "MEDIUM",
-      "match_reason": "Name \u2192 single property (3w): CARL RAY MARBURGER",
+      "match_confidence": "LOW",
+      "match_reason": "Name \u2192 single property (2w): CARL RAY",
       "prop_address": "1302 FOREST COVE DR",
       "prop_city": "HUMBLE",
       "prop_state": "TX",
@@ -281929,8 +281929,8 @@
       "legal": "",
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVWOTMEkIU3lrs4eVXCB+iWDzgc5HD14Xq5eLcMJPsmKlMomNrmMCqQY6taHYh431U9P8dvXoeosr6/scatLrexMNha2xxWnc6Sef0EH0HswlHY0aLX0MwwjAuZQXfp/FCA==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=DUQUE+EDWARD+MATTHEW%2C+DUQUE+MELISSA",
-      "match_confidence": "MEDIUM",
-      "match_reason": "Name \u2192 single property (3w): DUQUE EDWARD MATTHEW",
+      "match_confidence": "LOW",
+      "match_reason": "Name \u2192 single property (2w): DUQUE EDWARD",
       "prop_address": "1002 BAFFIN LN",
       "prop_city": "HOUSTON",
       "prop_state": "TX",
@@ -282784,7 +282784,7 @@
         "Named owner": 8
       },
       "score": 16,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490639",
@@ -282821,7 +282821,7 @@
         "Named owner": 8
       },
       "score": 16,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490638",
@@ -282858,7 +282858,7 @@
         "Named owner": 8
       },
       "score": 16,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490581",
@@ -282895,7 +282895,7 @@
         "Named owner": 8
       },
       "score": 16,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490553",
@@ -282932,7 +282932,7 @@
         "Named owner": 8
       },
       "score": 16,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490477",
@@ -282969,7 +282969,7 @@
         "Named owner": 8
       },
       "score": 16,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490423",
@@ -283006,7 +283006,7 @@
         "Named owner": 8
       },
       "score": 16,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490422",
@@ -283043,7 +283043,7 @@
         "Named owner": 8
       },
       "score": 16,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490336",
@@ -283080,7 +283080,7 @@
         "Named owner": 8
       },
       "score": 16,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490321",
@@ -283117,7 +283117,7 @@
         "Named owner": 8
       },
       "score": 16,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490267",
@@ -283154,7 +283154,7 @@
         "Named owner": 8
       },
       "score": 16,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490128",
@@ -283191,7 +283191,7 @@
         "Named owner": 8
       },
       "score": 16,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490107",
@@ -283228,7 +283228,7 @@
         "Named owner": 8
       },
       "score": 16,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489963",
@@ -283265,7 +283265,7 @@
         "Named owner": 8
       },
       "score": 16,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489929",
@@ -283302,7 +283302,7 @@
         "Named owner": 8
       },
       "score": 16,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489895",
@@ -283339,7 +283339,7 @@
         "Named owner": 8
       },
       "score": 16,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489781",
@@ -283376,7 +283376,7 @@
         "Named owner": 8
       },
       "score": 16,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489772",
@@ -283413,7 +283413,7 @@
         "Named owner": 8
       },
       "score": 16,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489752",
@@ -283450,7 +283450,7 @@
         "Named owner": 8
       },
       "score": 16,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489710",
@@ -283487,7 +283487,7 @@
         "Named owner": 8
       },
       "score": 16,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489627",
@@ -283524,7 +283524,7 @@
         "Named owner": 8
       },
       "score": 16,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489587",
@@ -283561,7 +283561,7 @@
         "Named owner": 8
       },
       "score": 16,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489583",
@@ -283598,7 +283598,7 @@
         "Named owner": 8
       },
       "score": 16,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489582",
@@ -283635,7 +283635,7 @@
         "Named owner": 8
       },
       "score": 16,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489500",
@@ -283672,7 +283672,7 @@
         "Named owner": 8
       },
       "score": 16,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489408",
@@ -283709,7 +283709,7 @@
         "Named owner": 8
       },
       "score": 16,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489307",
@@ -283746,7 +283746,7 @@
         "Named owner": 8
       },
       "score": 16,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489306",
@@ -283783,7 +283783,7 @@
         "Named owner": 8
       },
       "score": 16,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489292",
@@ -283820,7 +283820,7 @@
         "Named owner": 8
       },
       "score": 16,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489270",
@@ -283857,7 +283857,7 @@
         "Named owner": 8
       },
       "score": 16,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489170",
@@ -287708,7 +287708,7 @@
         "Institutional owner": -25
       },
       "score": 15,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490654",
@@ -287748,7 +287748,7 @@
         "Institutional owner": -25
       },
       "score": 15,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490635",
@@ -287788,7 +287788,7 @@
         "Institutional owner": -25
       },
       "score": 15,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490580",
@@ -287828,7 +287828,7 @@
         "Institutional owner": -25
       },
       "score": 15,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490502",
@@ -287868,7 +287868,7 @@
         "Institutional owner": -25
       },
       "score": 15,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490442",
@@ -287908,7 +287908,7 @@
         "Institutional owner": -25
       },
       "score": 15,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490374",
@@ -287948,7 +287948,7 @@
         "Institutional owner": -25
       },
       "score": 15,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490335",
@@ -287988,7 +287988,7 @@
         "Institutional owner": -25
       },
       "score": 15,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490302",
@@ -288028,7 +288028,7 @@
         "Institutional owner": -25
       },
       "score": 15,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490171",
@@ -288068,7 +288068,7 @@
         "Institutional owner": -25
       },
       "score": 15,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490169",
@@ -288108,7 +288108,7 @@
         "Institutional owner": -25
       },
       "score": 15,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489889",
@@ -288148,7 +288148,7 @@
         "Institutional owner": -25
       },
       "score": 15,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489871",
@@ -288188,7 +288188,7 @@
         "Institutional owner": -25
       },
       "score": 15,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489834",
@@ -288228,7 +288228,7 @@
         "Institutional owner": -25
       },
       "score": 15,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489805",
@@ -288268,7 +288268,7 @@
         "Institutional owner": -25
       },
       "score": 15,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489647",
@@ -288308,7 +288308,7 @@
         "Institutional owner": -25
       },
       "score": 15,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489605",
@@ -288348,7 +288348,7 @@
         "Institutional owner": -25
       },
       "score": 15,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489597",
@@ -288388,7 +288388,7 @@
         "Institutional owner": -25
       },
       "score": 15,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489560",
@@ -288428,7 +288428,7 @@
         "Institutional owner": -25
       },
       "score": 15,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489546",
@@ -288468,7 +288468,7 @@
         "Institutional owner": -25
       },
       "score": 15,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489459",
@@ -288508,7 +288508,7 @@
         "Institutional owner": -25
       },
       "score": 15,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489425",
@@ -288548,7 +288548,7 @@
         "Institutional owner": -25
       },
       "score": 15,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489261",
@@ -288588,7 +288588,7 @@
         "Institutional owner": -25
       },
       "score": 15,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489126",
@@ -291508,7 +291508,7 @@
         "Institutional owner": -25
       },
       "score": 11,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489815",
@@ -291548,7 +291548,7 @@
         "Institutional owner": -25
       },
       "score": 11,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-488669",
@@ -292021,7 +292021,7 @@
         "apn": "042-158-000-0060"
       },
       "dm_enriched_date": "2026-12-12",
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490258",
@@ -292062,7 +292062,7 @@
         "Institutional owner": -25
       },
       "score": 11,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489918",
@@ -292103,7 +292103,7 @@
         "Institutional owner": -25
       },
       "score": 11,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-484437",
@@ -292185,7 +292185,7 @@
         "Institutional owner": -25
       },
       "score": 11,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489626",
@@ -292226,7 +292226,7 @@
         "Institutional owner": -25
       },
       "score": 11,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489624",
@@ -292267,7 +292267,7 @@
         "Institutional owner": -25
       },
       "score": 11,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489622",
@@ -292308,7 +292308,7 @@
         "Institutional owner": -25
       },
       "score": 11,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489617",
@@ -292349,7 +292349,7 @@
         "Institutional owner": -25
       },
       "score": 11,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489616",
@@ -292390,7 +292390,7 @@
         "Institutional owner": -25
       },
       "score": 11,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489557",
@@ -292431,7 +292431,7 @@
         "Institutional owner": -25
       },
       "score": 11,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489556",
@@ -292472,7 +292472,7 @@
         "Institutional owner": -25
       },
       "score": 11,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489554",
@@ -292488,7 +292488,7 @@
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVb8AkGVVWc3MhZcj7I9/gO8fUuI8VF5owpLiw0xt/B5MryY/ra3C2p8s4m5B7O+/YlFk4MP1IbYUM7gXBRS4B4Zl3lxsxkKQOXzvqkNW60HLsZ9sxPgafqh89l7UyXVXJQ==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=MIDLAND+CREDIT+MANAGEMENT+INC",
       "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): BEATRIZ, LARA",
+      "match_reason": "Name \u2192 single property (2w): BEATRIZ LARA",
       "prop_address": "10043 LASABER CT",
       "prop_city": "HOUSTON",
       "prop_state": "TX",
@@ -292513,7 +292513,7 @@
         "Institutional owner": -25
       },
       "score": 11,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489551",
@@ -292607,7 +292607,7 @@
         "apn": "115-057-001-0072"
       },
       "dm_enriched_date": "2026-12-12",
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489550",
@@ -292648,7 +292648,7 @@
         "Institutional owner": -25
       },
       "score": 11,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489473",
@@ -292689,7 +292689,7 @@
         "Institutional owner": -25
       },
       "score": 11,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489424",
@@ -292730,7 +292730,7 @@
         "Institutional owner": -25
       },
       "score": 11,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489418",
@@ -292771,7 +292771,7 @@
         "Institutional owner": -25
       },
       "score": 11,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489392",
@@ -292812,7 +292812,7 @@
         "Institutional owner": -25
       },
       "score": 11,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489362",
@@ -292853,7 +292853,7 @@
         "Institutional owner": -25
       },
       "score": 11,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489361",
@@ -292894,7 +292894,7 @@
         "Institutional owner": -25
       },
       "score": 11,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489359",
@@ -292935,7 +292935,7 @@
         "Institutional owner": -25
       },
       "score": 11,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489324",
@@ -292976,7 +292976,7 @@
         "Institutional owner": -25
       },
       "score": 11,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489323",
@@ -293017,7 +293017,7 @@
         "Institutional owner": -25
       },
       "score": 11,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489275",
@@ -293058,7 +293058,7 @@
         "Institutional owner": -25
       },
       "score": 11,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489190",
@@ -293229,7 +293229,7 @@
         "apn": "124-369-001-0001"
       },
       "dm_enriched_date": "2026-12-12",
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489141",
@@ -296357,8 +296357,8 @@
       "legal": "",
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVbxK9pj/vxuDPV+rbhFe72a6kd7XQEIwu2VyoRlzX7jjUR/G5Cgd72LvE1Buq/SxLipYSqdGXBgtBOUlSUfoZ8YTawfqBlNKYR38zK9bz46G9PiyaRVcjlPTVJLCoV4oCQ==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=JPMORGAN+CHASE+BANK+N+A",
-      "match_confidence": "MEDIUM",
-      "match_reason": "Name \u2192 single property (3w): LANGHAM JEFFERSON C",
+      "match_confidence": "LOW",
+      "match_reason": "Name \u2192 single property (2w): LANGHAM JEFFERSON",
       "prop_address": "1007 JEWETT ST",
       "prop_city": "HOUSTON",
       "prop_state": "TX",
@@ -297200,8 +297200,8 @@
       "legal": "",
       "clerk_url": "https://www.cclerk.hctx.net/applications/websearch/RP.aspx",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=CY-PAIN+%26+SPINE+PLLC",
-      "match_confidence": "MEDIUM",
-      "match_reason": "Name \u2192 single property (3w): CY-PAIN & SPINE",
+      "match_confidence": "LOW",
+      "match_reason": "Name \u2192 single property (2w): CY-PAIN &",
       "prop_address": "9717 JONES RD",
       "prop_city": "HOUSTON",
       "prop_state": "TX",
@@ -298781,8 +298781,8 @@
       "legal": "",
       "clerk_url": "https://www.cclerk.hctx.net/applications/websearch/RP.aspx",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=C+JOHNSON+FUNERAL+HOME+INC",
-      "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): C JOHNSON",
+      "match_confidence": "MEDIUM",
+      "match_reason": "Name \u2192 single property (3w): C JOHNSON FUNERAL",
       "prop_address": "5730 CALHOUN RD",
       "prop_city": "HOUSTON",
       "prop_state": "TX",
@@ -298973,7 +298973,7 @@
         "Institutional owner": -25
       },
       "score": 8,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490048",
@@ -299013,7 +299013,7 @@
         "Institutional owner": -25
       },
       "score": 8,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490044",
@@ -299053,7 +299053,7 @@
         "Institutional owner": -25
       },
       "score": 8,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490043",
@@ -299093,7 +299093,7 @@
         "Institutional owner": -25
       },
       "score": 8,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490037",
@@ -299133,7 +299133,7 @@
         "Institutional owner": -25
       },
       "score": 8,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490036",
@@ -299173,7 +299173,7 @@
         "Institutional owner": -25
       },
       "score": 8,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490032",
@@ -299213,7 +299213,7 @@
         "Institutional owner": -25
       },
       "score": 8,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490031",
@@ -299253,7 +299253,7 @@
         "Institutional owner": -25
       },
       "score": 8,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490028",
@@ -299293,7 +299293,7 @@
         "Institutional owner": -25
       },
       "score": 8,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490020",
@@ -299333,7 +299333,7 @@
         "Institutional owner": -25
       },
       "score": 8,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490019",
@@ -299373,7 +299373,7 @@
         "Institutional owner": -25
       },
       "score": 8,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490018",
@@ -299413,7 +299413,7 @@
         "Institutional owner": -25
       },
       "score": 8,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490017",
@@ -299453,7 +299453,7 @@
         "Institutional owner": -25
       },
       "score": 8,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490015",
@@ -299493,7 +299493,7 @@
         "Institutional owner": -25
       },
       "score": 8,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490014",
@@ -299533,7 +299533,7 @@
         "Institutional owner": -25
       },
       "score": 8,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490013",
@@ -299573,7 +299573,7 @@
         "Institutional owner": -25
       },
       "score": 8,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490012",
@@ -299613,7 +299613,7 @@
         "Institutional owner": -25
       },
       "score": 8,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-488390",
@@ -321710,7 +321710,7 @@
         "Institutional owner": -25
       },
       "score": 5,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-488757",
@@ -324236,7 +324236,7 @@
         "Institutional owner": -25
       },
       "score": 1,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490231",
@@ -324276,7 +324276,7 @@
         "Institutional owner": -25
       },
       "score": 1,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-490150",
@@ -324316,7 +324316,7 @@
         "Institutional owner": -25
       },
       "score": 1,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489891",
@@ -324356,7 +324356,7 @@
         "Institutional owner": -25
       },
       "score": 1,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489686",
@@ -324396,7 +324396,7 @@
         "Institutional owner": -25
       },
       "score": 1,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489651",
@@ -324436,7 +324436,7 @@
         "Institutional owner": -25
       },
       "score": 1,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489625",
@@ -324476,7 +324476,7 @@
         "Institutional owner": -25
       },
       "score": 1,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489620",
@@ -324516,7 +324516,7 @@
         "Institutional owner": -25
       },
       "score": 1,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489619",
@@ -324556,7 +324556,7 @@
         "Institutional owner": -25
       },
       "score": 1,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489611",
@@ -324596,7 +324596,7 @@
         "Institutional owner": -25
       },
       "score": 1,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489580",
@@ -324636,7 +324636,7 @@
         "Institutional owner": -25
       },
       "score": 1,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489276",
@@ -324676,7 +324676,7 @@
         "Institutional owner": -25
       },
       "score": 1,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489258",
@@ -324716,7 +324716,7 @@
         "Institutional owner": -25
       },
       "score": 1,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489097",
@@ -326156,7 +326156,7 @@
         "Institutional owner": -25
       },
       "score": 0,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-488761",
@@ -337612,7 +337612,7 @@
         "Institutional owner": -25
       },
       "score": 0,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489810",
@@ -337650,7 +337650,7 @@
         "Institutional owner": -25
       },
       "score": 0,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489761",
@@ -337688,7 +337688,7 @@
         "Institutional owner": -25
       },
       "score": 0,
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-489178",
@@ -337791,8 +337791,8 @@
       "legal": "",
       "clerk_url": "https://www.cclerk.hctx.netEComm/ViewEdocs.aspx?ID=ihpahpMbvcoWkF5RdbzIVbejs++bjZTnZGRTSkxETz/TSxhqHxSBTtBaoCdFTTD0nVRVe3Q347Qbbdz7omGQxJjmHgwi3bCu8pjBndvRx2j6O+w6/BVAuCKU1AUg3kq/j6nG1xUcVo9KrJjB/p4JrA==",
       "hcad_url": "https://hcad.org/property-search/real-property/search-by-owner-name/?name=PRESTIGE+POSTING+AND+PUBLISHING+LLC",
-      "match_confidence": "LOW",
-      "match_reason": "Name \u2192 single property (2w): LB-DWELLING SERIES",
+      "match_confidence": "MEDIUM",
+      "match_reason": "Name \u2192 single property (3w): LB-DWELLING SERIES V",
       "prop_address": "3538 OMEARA",
       "prop_city": "HOUSTON",
       "prop_state": "TX",
@@ -338540,7 +338540,7 @@
         "apn": "120-613-003-0003"
       },
       "dm_enriched_date": "2026-12-12",
-      "is_new": true
+      "is_new": false
     },
     {
       "doc_num": "RP-2026-486176",
